@@ -5,7 +5,7 @@ Website: https://erickshonata-byte.github.io/crypto-intelligence-report/
 Weekly Bitcoin and crypto research from public data. Open `index.html` to read it on your computer. It works offline.
 Each section has its own page, and the pages share the files in `assets/`.
 
-To refresh the numbers, double-click `Update report.bat` (about 5 minutes, needs Python with pandas and numpy).
+To refresh the numbers, double-click `Update report.bat` (about 8 minutes, needs Python with pandas and numpy).
 It updates prices, charts, forecasts, odds and tables. It does not rewrite the commentary, trade levels, calendar or news,
 which are dated 25 December 2026 and live in `pipeline/template.html`. The report shows a notice when they are out of date.
 
