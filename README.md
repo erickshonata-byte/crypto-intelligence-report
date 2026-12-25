@@ -2,7 +2,8 @@
 
 Website: https://erickshonata-byte.github.io/crypto-intelligence-report/
 
-Weekly Bitcoin and crypto research from public data. The website is `index.html`, one file that also works offline.
+Weekly Bitcoin and crypto research from public data. Open `index.html` to read it on your computer. It works offline.
+Each section has its own page, and the pages share the files in `assets/`.
 
 To refresh the numbers, double-click `Update report.bat` (about 5 minutes, needs Python with pandas and numpy).
 It updates prices, charts, forecasts, odds and tables. It does not rewrite the commentary, trade levels, calendar or news,
@@ -15,7 +16,8 @@ which are dated 25 December 2026 and live in `pipeline/template.html`. The repor
 - `pipeline/wallets.py` tracks trading-firm wallets on Ethereum and keeps a history in `data/wallet_history.json`
 - `pipeline/labels.py` rebuilds the wallet labels, only needed if you want newer ones
 - `pipeline/sources.py` holds the source directory and extra readings
-- `pipeline/build.py` creates `index.html` (and an identical `Crypto Intelligence Report.html` for local use, not kept in Git)
+- `pipeline/cycle.py` tests the four-year cycle against the US yield curve
+- `pipeline/build.py` creates all the pages from `pipeline/template.html`
 - `data/status.json` lists which feeds worked on the last run
 
 Updating on your computer does not change the website until you commit and push the new files.
