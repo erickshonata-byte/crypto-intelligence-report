@@ -2001,6 +2001,111 @@
    "ok": true,
    "bytes": 56541,
    "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=real-world-assets-rwa&order=market_cap_desc&per_page=60&price_change_percentage=7d,30d,1y"
+  },
+  "sup_AAVE.json": {
+   "ok": true,
+   "bytes": 37962,
+   "url": "https://api.coingecko.com"
+  },
+  "sup_AERO.json": {
+   "ok": true,
+   "bytes": 38050,
+   "url": "https://api.coingecko.com"
+  },
+  "sup_CAKE.json": {
+   "ok": true,
+   "bytes": 37828,
+   "url": "https://api.coingecko.com"
+  },
+  "sup_COW.json": {
+   "ok": true,
+   "bytes": 38210,
+   "url": "https://api.coingecko.com"
+  },
+  "sup_CRV.json": {
+   "ok": true,
+   "bytes": 38162,
+   "url": "https://api.coingecko.com"
+  },
+  "sup_ENA.json": {
+   "ok": true,
+   "bytes": 38274,
+   "url": "https://api.coingecko.com"
+  },
+  "sup_ETHFI.json": {
+   "ok": true,
+   "bytes": 38034,
+   "url": "https://api.coingecko.com"
+  },
+  "sup_GMX.json": {
+   "ok": true,
+   "bytes": 37439,
+   "url": "https://api.coingecko.com"
+  },
+  "sup_HYPE.json": {
+   "ok": true,
+   "bytes": 37721,
+   "url": "https://api.coingecko.com"
+  },
+  "sup_JTO.json": {
+   "ok": true,
+   "bytes": 38198,
+   "url": "https://api.coingecko.com"
+  },
+  "sup_JUP.json": {
+   "ok": true,
+   "bytes": 38104,
+   "url": "https://api.coingecko.com"
+  },
+  "sup_LDO.json": {
+   "ok": true,
+   "bytes": 38201,
+   "url": "https://api.coingecko.com"
+  },
+  "sup_LINK.json": {
+   "ok": true,
+   "bytes": 37579,
+   "url": "https://api.coingecko.com"
+  },
+  "sup_LIT.json": {
+   "ok": true,
+   "bytes": 37404,
+   "url": "https://api.coingecko.com"
+  },
+  "sup_PUMP.json": {
+   "ok": true,
+   "bytes": 38912,
+   "url": "https://api.coingecko.com"
+  },
+  "sup_RAY.json": {
+   "ok": true,
+   "bytes": 38065,
+   "url": "https://api.coingecko.com"
+  },
+  "sup_SKY.json": {
+   "ok": true,
+   "bytes": 38507,
+   "url": "https://api.coingecko.com"
+  },
+  "sup_UNI.json": {
+   "ok": true,
+   "bytes": 37869,
+   "url": "https://api.coingecko.com"
+  },
+  "spot_pair.json": {
+   "ok": true,
+   "bytes": 97465,
+   "url": "https://api.exchange.coinbase.com"
+  },
+  "bg_lth-sopr.json": {
+   "ok": true,
+   "bytes": 81273,
+   "url": "https://bitcoin-data.com"
+  },
+  "bg_true-market-mean.json": {
+   "ok": true,
+   "bytes": 94440,
+   "url": "https://bitcoin-data.com"
   }
  }
 }

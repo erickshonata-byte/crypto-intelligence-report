@@ -17,6 +17,7 @@ which are dated 25 December 2026 and live in `pipeline/template.html`. The repor
 - `pipeline/labels.py` rebuilds the wallet labels, only needed if you want newer ones
 - `pipeline/sources.py` holds the source directory and extra readings
 - `pipeline/cycle.py` tests the four-year cycle against the US yield curve
+- `pipeline/signals.py` rebuilds and tests signals in the style of CryptoQuant, Glassnode and Token Terminal
 - `pipeline/build.py` creates all the pages from `pipeline/template.html`
 - `data/status.json` lists which feeds worked on the last run
 

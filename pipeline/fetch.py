@@ -40,7 +40,7 @@ def paged_cm(asset, metrics, name, start="2010-07-01"):
 
 FRED = "T10Y2Y T10Y3M DGS10 DGS2 DGS3MO DGS30 DFII10 T10YIE WALCL RRPONTSYD WTREGEN M2SL BAMLH0A0HYM2 CPIAUCSL PCEPILFE UNRATE PAYEMS ICSA DFEDTARU DTWEXBGS SP500 NASDAQCOM VIXCLS NFCI USREC WRESBAL".split()
 YAHOO = {"dxy": "DX-Y.NYB", "gold": "GC=F", "spx": "^GSPC", "ndx": "^NDX", "vix": "^VIX", "mstr": "MSTR", "coin": "COIN", "oil": "CL=F", "ibit": "IBIT"}
-BGEO = "sopr sth-sopr sth-mvrv sth-realized-price lth-realized-price realized-price nupl puell-multiple reserve-risk etf-flow-btc supply-profit".split()
+BGEO = "sopr sth-sopr sth-mvrv sth-realized-price lth-realized-price realized-price nupl puell-multiple reserve-risk etf-flow-btc supply-profit lth-sopr true-market-mean".split()
 RSS = {"cointelegraph": "https://cointelegraph.com/rss", "theblock": "https://www.theblock.co/rss.xml", "decrypt": "https://decrypt.co/feed",
        "fed": "https://www.federalreserve.gov/feeds/press_all.xml",
        "gnews_btc": "https://news.google.com/rss/search?q=bitcoin+when:3d&hl=en-US&gl=US&ceid=US:en",
@@ -83,12 +83,36 @@ VAL = {"HYPE": ("hyperliquid", "parent#hyperliquid", "hyperliquid", "HYPEUSDT"),
  "RAY": ("raydium", "parent#raydium", "raydium", "RAYDIUMUSDT"), "CRV": ("curve-dao-token", "parent#curve-finance", "curve-finance", "CRVUSDT"), "MORPHO": ("morpho", "parent#morpho", "morpho", "MORPHOUSDT"),
  "ONDO": ("ondo-finance", "parent#ondo-finance", "ondo-finance", "ONDOUSDT"), "COW": ("cow-protocol", "cowswap", "cowswap", "COWUSDT"), "JTO": ("jito-governance-token", "parent#jito", "jito", "JTOUSDT"), "DYDX": ("dydx-chain", "parent#dydx", "dydx", "DYDXUSDT"),
  "COMP": ("compound-governance-token", "parent#compound-finance", "compound-finance", "COMPUSDT"), "ETH": ("ethereum", "ethereum", "ethereum", "ETHUSDT"), "TRX": ("tron", "tron", "tron", "TRXUSDT"), "SOL": ("solana", "solana", "solana", "SOLUSDT"), "NEAR": ("near", "parent#near-protocol", "near", "NEARUSDT"), "BNB": ("binancecoin", "bsc", "bsc", "BNBUSDT"), "AVAX": ("avalanche-2", "avalanche", "avalanche", "AVAXUSDT")}
+SUP = "SKY PUMP HYPE AAVE GMX CAKE AERO COW ETHFI CRV JUP LDO UNI LINK LIT RAY JTO ENA".split()
+def spot_daily():
+    """Daily BTC closes on Coinbase (dollars) and Binance (USDT), for the Coinbase premium."""
+    try:
+        day = 86400; now = int(time.time())//day*day; cb = {}; bn = {}; t = 1546300800
+        while t < now:
+            for x in json.loads(get(f"https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity={day}&start={t}&end={t+299*day}")): cb[x[0]] = x[4]
+            t += 300*day; time.sleep(.3)
+        t = 1546300800
+        while t < now:
+            for x in json.loads(get(f"https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=1000&startTime={t*1000}")): bn[x[0]//1000] = float(x[4])
+            t += 1000*day
+        o = [[k, cb[k], bn[k]] for k in sorted(cb) if k in bn and k < now]; (RAW/"spot_pair.json").write_text(json.dumps(o)); STATUS["spot_pair.json"] = {"ok": True, "rows": len(o), "url": "https://api.exchange.coinbase.com"}
+    except Exception as e: STATUS["spot_pair.json"] = {"ok": False, "error": str(e)[:120], "stale_copy": (RAW/"spot_pair.json").exists()}
+
+def supply():
+    """One year of circulating supply (market value / price) for the ranked tokens. CoinGecko limits free calls, so this is slow."""
+    for k in SUP:
+        for wait in (0, 25):
+            time.sleep(wait); save(f"sup_{k}.json", f"https://api.coingecko.com/api/v3/coins/{VAL[k][0]}/market_chart?vs_currency=usd&days=365&interval=daily")
+            if STATUS[f"sup_{k}.json"]["ok"]: break
+        time.sleep(5)
+
 def alpha(ex):
     """Inputs for the valuation, TradFi-token and driver sections."""
     f = [ex.submit(save, "llama_holders.json", f"{L}/overview/fees?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyHoldersRevenue"),
          ex.submit(seq, [("cg_alpha.json", "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&per_page=100&price_change_percentage=7d,30d,1y&ids="+",".join(v[0] for v in VAL.values())+",pax-gold,tether-gold"),
                          ("cg_stock.json", "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=tokenized-stock&order=market_cap_desc&per_page=100&price_change_percentage=7d,30d"),
                          ("cg_rwa.json", "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=real-world-assets-rwa&order=market_cap_desc&per_page=60&price_change_percentage=7d,30d,1y")], 6)]
+    f += [ex.submit(spot_daily), ex.submit(lambda q=f[1]: (q.result(), supply()))]
     for k, v in VAL.items():
         f.append(ex.submit(save, f"rev_{k}.json", f"{L}/summary/fees/{v[2]}?dataType=dailyRevenue"))
         f.append(ex.submit(save, f"vk_{k}.json", f"https://fapi.binance.com/fapi/v1/klines?symbol={v[3]}&interval=1d&limit=1000"))

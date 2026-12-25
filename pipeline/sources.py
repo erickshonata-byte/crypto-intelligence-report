@@ -9,8 +9,9 @@ FEEDS = [
  ("Coin Metrics Community", "https://coinmetrics.io/community-network-data/", "Bitcoin price since 2010, MVRV, active addresses, hash rate, exchange flows; ETH MVRV", r"^cm_"),
  ("bitcoin-data.com (BGeometrics)", "https://bitcoin-data.com", "SOPR, NUPL, holder cost bases, Puell, reserve risk, supply in profit", r"^bg_"),
  ("Binance spot and futures", "https://www.binance.com", "Prices, funding, open interest and long/short ratios for coins, tokenized shares and commodities", r"^(k_|vk_|tk_|tf_|oi_|ls_|btc_|premium|fticker)"),
+ ("Coinbase Exchange", "https://exchange.coinbase.com", "Daily Bitcoin price in dollars, for the Coinbase premium", r"^spot_pair"),
  ("Deribit", "https://www.deribit.com", "Options prices, implied volatility, futures premium", r"^(deribit|dvol)"),
- ("CoinGecko", "https://www.coingecko.com", "Market values, dominance, trending coins", r"^cg_"),
+ ("CoinGecko", "https://www.coingecko.com", "Market values, circulating supply, dominance, trending coins", r"^(cg_|sup_)"),
  ("DefiLlama", "https://defillama.com", "Protocol fees and revenue, value locked, DEX volume, stablecoins", r"^(llama_|rev_)"),
  ("cryptoetf.today", "https://cryptoetf.today/en/bitcoin-etf-flows", "US spot ETF flows by day", r"^etf_"),
  ("CFTC Commitments of Traders", "https://publicreporting.cftc.gov", "CME Bitcoin futures positions by trader type", r"^cftc"),
@@ -41,7 +42,7 @@ BLOCKED = [
 ]
 A = lambda t, u, n="": [t, u, n]
 READ = {
- "Used in the report": [
+ "Used in the report": [ A("CryptoQuant docs: bull-bear indicator", "https://docs.cryptoquant.com/v2/community/bitcoin-bull-bear-indicator"), A("CryptoQuant docs: metric definitions", "https://docs.cryptoquant.com/indicator-api/crypto.md"), A("Glassnode week 27, 2024: cost basis framework", "https://research.glassnode.com/the-week-onchain-week-27-2024/"), A("Token Terminal docs: metrics", "https://docs.tokenterminal.com/docs/metrics-1"),
   A("eth-labels: open wallet labels", "https://github.com/dawsbot/eth-labels"), A("etherscan-labels: open wallet labels", "https://github.com/brianleect/etherscan-labels"), A("MEV Blocker: public Ethereum node", "https://mevblocker.io"), A("PublicNode: public Ethereum node", "https://ethereum-rpc.publicnode.com"),
   A("TokenPost: FTX SOL to Wintermute", "https://www.tokenpost.com/news/investing/80997"), A("Crypto Economy: Wintermute ETH transfers", "https://crypto-economy.com/wintermute-transfers-160m-in-eth-as-ethereum-faces-key-resistance/"), A("The Block: tokenized assets in 2026", "https://theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688"), A("KuCoin: SKY emissions vote", "https://www.kucoin.com/news/flash/sky-token-rises-10-after-governance-vote-slows-staking-emissions-and-expands-usds-lending"), A("DEXTools: PUMP unlocks", "https://www.dextools.io/news/pump-fun-10b-pump-unlock-thin-solana-meme-market-june-2026"),
   A("Glassnode week 49: A Crisis of Faith", "https://research.glassnode.com/the-week-onchain-week-49-2026/"), A("Glassnode week 50: The Price of Money", "https://research.glassnode.com/the-week-onchain-week-50-2026/"), A("Glassnode week 51: Holiday Range", "https://research.glassnode.com/the-week-onchain-week-51-2026/"),
@@ -83,7 +84,7 @@ def build():
     add("Crypto stocks", "Strategy Bitcoin holdings", "855,000 BTC", "Average cost about $75,340", "Yahoo Finance article", "2026-12-21")
     e = pd.DataFrame(J("cm_eth.json")); s = pd.Series(pd.to_numeric(e.CapMVRVCur, errors="coerce").values, pd.to_datetime(e.time).dt.tz_localize(None)).dropna(); add("On-chain", "Ethereum MVRV", f"{s.iloc[-1]:.2f}", f"Lower on {(s < s.iloc[-1]).mean()*100:.0f}% of days since 2016", "Coin Metrics", s.index[-1])
     for f, k, n in (("sth-sopr", "sthSopr", "Recent buyers' SOPR"), ("puell-multiple", "puellMultiple", "Puell multiple (bitcoin-data.com)"), ("reserve-risk", "reserveRisk", "Reserve risk")):
-        s = bgeo(f, k); h = s.loc["2013":]; add("On-chain", n, f"{s.iloc[-1]:.5f}" if s.iloc[-1] < .01 else f"{s.iloc[-1]:.2f}", "Lower on "+(f"{(h < h.iloc[-1]).mean()*100:.0f}%" if (h < h.iloc[-1]).mean() >= .01 else "under 1%")+" of days since 2013", "bitcoin-data.com", s.index[-1])
+        s = bgeo(f, k); h = s.loc["2013":]; add("On-chain", n, f"{s.iloc[-1]:.5f}" if s.iloc[-1] < .01 else f"{s.iloc[-1]:.2f}", "Lower on "+(f"{(h < h.iloc[-1]).mean()*100:.0f}%" if (h < h.iloc[-1]).mean() >= .01 else "under 1%")+" of days since December 2022", "bitcoin-data.com", s.index[-1])
     f = J("mempool_fees.json"); now = json.loads((ROOT/"data/report.json").read_text())["generated"][:10]; add("On-chain", "Fast transaction fee", f"{f['fastestFee']} sat/vB", "Low demand for block space", "mempool.space", now)
     v = J("llama_tvl.json"); s = pd.Series([x["tvl"] for x in v], pd.to_datetime([x["date"] for x in v], unit="s")); add("DeFi", "Value locked in DeFi", f"${s.iloc[-1]/1e9:.0f}B", pct(s, 30)+" in 30 days", "DefiLlama", s.index[-1])
     for g, n in (("llama_dex.json", "DEX trading volume, 30 days"), ("llama_rev.json", "All protocol revenue, 30 days")):
