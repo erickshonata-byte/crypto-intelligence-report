@@ -18,6 +18,10 @@ hs = rd("wallet_history.json") if (D/"wallet_history.json").exists() else []
 j["wh"] = [x for x in hs if j["w"] and x["at"] <= j["w"]["at"]-20*3600][-1:]
 t = (R/"pipeline/template.html").read_text(encoding="utf8")
 css, shell, js = (re.search(rf"<!--{n}-->\n(?:<\w+>\n)?(.*?)\n(?:</\w+>\n)?<!--/{n}-->", t, re.S)[1] for n in ("css", "page", "js"))
+HIDE = {"LIT"}  # tokens left off every page
+j["fund"] = [x for x in j["fund"] if x.get("sym") not in HIDE]
+j["al"]["value"]["rows"] = [x for x in j["al"]["value"]["rows"] if x["sym"] not in HIDE]
+j["sg"]["tt"] = [x for x in j["sg"]["tt"] if x["sym"] not in HIDE]
 A = R/"assets"; A.mkdir(exist_ok=True); out = {"style.css": css, "data.js": "window.REPORT="+json.dumps(j, ensure_ascii=True, separators=(",", ":"))+";", "app.js": js}
 ver = hashlib.sha256("".join(out.values()).encode()).hexdigest()[:8]
 for n, s in out.items(): (A/n).write_text(s, encoding="utf8", newline="\n")
