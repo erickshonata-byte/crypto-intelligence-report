@@ -1,20 +1,20 @@
 {
- "fetched_at": 1798197108666,
+ "fetched_at": 1798266831750,
  "feeds": {
+  "fred_DFII10.csv": {
+   "ok": true,
+   "bytes": 100015,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10"
+  },
+  "fred_M2SL.csv": {
+   "ok": true,
+   "bytes": 14664,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL"
+  },
   "fred_WALCL.csv": {
    "ok": true,
    "bytes": 23529,
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL"
-  },
-  "fred_DGS2.csv": {
-   "ok": true,
-   "bytes": 210008,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2"
-  },
-  "fred_T10Y2Y.csv": {
-   "ok": true,
-   "bytes": 210941,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y"
   },
   "fred_WTREGEN.csv": {
    "ok": true,
@@ -26,61 +26,6 @@
    "bytes": 12690,
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
   },
-  "fred_DFII10.csv": {
-   "ok": true,
-   "bytes": 100015,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10"
-  },
-  "fred_RRPONTSYD.csv": {
-   "ok": true,
-   "bytes": 96346,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD"
-  },
-  "fred_UNRATE.csv": {
-   "ok": true,
-   "bytes": 14241,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE"
-  },
-  "fred_M2SL.csv": {
-   "ok": true,
-   "bytes": 14664,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL"
-  },
-  "fred_T10YIE.csv": {
-   "ok": true,
-   "bytes": 99092,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE"
-  },
-  "fred_DGS30.csv": {
-   "ok": true,
-   "bytes": 207429,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30"
-  },
-  "fred_DGS3MO.csv": {
-   "ok": true,
-   "bytes": 187559,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO"
-  },
-  "fred_T10Y3M.csv": {
-   "ok": true,
-   "bytes": 187049,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M"
-  },
-  "fred_DTWEXBGS.csv": {
-   "ok": true,
-   "bytes": 105613,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS"
-  },
-  "fred_DGS10.csv": {
-   "ok": true,
-   "bytes": 269835,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
-  },
-  "fred_DFEDTARU.csv": {
-   "ok": true,
-   "bytes": 105354,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU"
-  },
   "fred_PCEPILFE.csv": {
    "ok": true,
    "bytes": 14809,
@@ -91,114 +36,169 @@
    "bytes": 17801,
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL"
   },
-  "y_dxy.json": {
+  "fred_DGS10.csv": {
    "ok": true,
-   "bytes": 278355,
-   "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=10y&interval=1d"
+   "bytes": 269835,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
   },
-  "fred_NFCI.csv": {
+  "fred_T10Y3M.csv": {
    "ok": true,
-   "bytes": 51730,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI"
+   "bytes": 187049,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M"
   },
-  "fred_WRESBAL.csv": {
+  "fred_DGS30.csv": {
    "ok": true,
-   "bytes": 23031,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WRESBAL"
+   "bytes": 207429,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30"
   },
-  "y_gold.json": {
+  "fred_T10YIE.csv": {
    "ok": true,
-   "bytes": 240169,
-   "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=10y&interval=1d"
+   "bytes": 99092,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE"
+  },
+  "fred_DGS3MO.csv": {
+   "ok": true,
+   "bytes": 187559,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO"
+  },
+  "fred_RRPONTSYD.csv": {
+   "ok": true,
+   "bytes": 96346,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD"
+  },
+  "fred_DGS2.csv": {
+   "ok": true,
+   "bytes": 210008,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2"
+  },
+  "fred_T10Y2Y.csv": {
+   "ok": true,
+   "bytes": 210941,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y"
+  },
+  "fred_UNRATE.csv": {
+   "ok": true,
+   "bytes": 14241,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE"
   },
   "fred_PAYEMS.csv": {
    "ok": true,
    "bytes": 18441,
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS"
   },
-  "fred_ICSA.csv": {
+  "y_dxy.json": {
    "ok": true,
-   "bytes": 56364,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA"
+   "bytes": 278355,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=10y&interval=1d"
   },
-  "rss_cointelegraph.xml": {
+  "fred_DTWEXBGS.csv": {
    "ok": true,
-   "bytes": 53825,
-   "url": "https://cointelegraph.com/rss"
+   "bytes": 105613,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS"
   },
-  "y_spx.json": {
+  "y_gold.json": {
    "ok": true,
-   "bytes": 261101,
-   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=10y&interval=1d"
-  },
-  "y_ndx.json": {
-   "ok": true,
-   "bytes": 251818,
-   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?range=10y&interval=1d"
-  },
-  "rss_theblock.xml": {
-   "ok": true,
-   "bytes": 30429,
-   "url": "https://www.theblock.co/rss.xml"
-  },
-  "rss_decrypt.xml": {
-   "ok": true,
-   "bytes": 40566,
-   "url": "https://decrypt.co/feed"
-  },
-  "y_mstr.json": {
-   "ok": true,
-   "bytes": 273339,
-   "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSTR?range=10y&interval=1d"
-  },
-  "fred_VIXCLS.csv": {
-   "ok": true,
-   "bytes": 162445,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS"
-  },
-  "rss_fed.xml": {
-   "ok": true,
-   "bytes": 14863,
-   "url": "https://www.federalreserve.gov/feeds/press_all.xml"
-  },
-  "y_coin.json": {
-   "ok": true,
-   "bytes": 151993,
-   "url": "https://query1.finance.yahoo.com/v8/finance/chart/COIN?range=10y&interval=1d"
-  },
-  "fred_SP500.csv": {
-   "ok": true,
-   "bytes": 48891,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500"
+   "bytes": 240169,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=10y&interval=1d"
   },
   "fred_NASDAQCOM.csv": {
    "ok": true,
    "bytes": 282173,
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM"
   },
+  "y_spx.json": {
+   "ok": true,
+   "bytes": 261101,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=10y&interval=1d"
+  },
+  "fred_WRESBAL.csv": {
+   "ok": true,
+   "bytes": 23031,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WRESBAL"
+  },
+  "fred_SP500.csv": {
+   "ok": true,
+   "bytes": 48891,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500"
+  },
+  "fred_NFCI.csv": {
+   "ok": true,
+   "bytes": 51730,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI"
+  },
+  "fred_ICSA.csv": {
+   "ok": true,
+   "bytes": 56364,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA"
+  },
+  "fred_USREC.csv": {
+   "ok": true,
+   "bytes": 26855,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=USREC"
+  },
+  "fred_DFEDTARU.csv": {
+   "ok": true,
+   "bytes": 105370,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU"
+  },
+  "rss_decrypt.xml": {
+   "ok": true,
+   "bytes": 40318,
+   "url": "https://decrypt.co/feed"
+  },
+  "y_ndx.json": {
+   "ok": true,
+   "bytes": 251818,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?range=10y&interval=1d"
+  },
+  "rss_cointelegraph.xml": {
+   "ok": true,
+   "bytes": 53989,
+   "url": "https://cointelegraph.com/rss"
+  },
+  "fred_VIXCLS.csv": {
+   "ok": true,
+   "bytes": 162445,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS"
+  },
+  "y_vix.json": {
+   "ok": true,
+   "bytes": 266141,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=10y&interval=1d"
+  },
+  "rss_theblock.xml": {
+   "ok": true,
+   "bytes": 34963,
+   "url": "https://www.theblock.co/rss.xml"
+  },
+  "y_coin.json": {
+   "ok": true,
+   "bytes": 151993,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/COIN?range=10y&interval=1d"
+  },
+  "rss_fed.xml": {
+   "ok": true,
+   "bytes": 14863,
+   "url": "https://www.federalreserve.gov/feeds/press_all.xml"
+  },
+  "y_mstr.json": {
+   "ok": true,
+   "bytes": 273339,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSTR?range=10y&interval=1d"
+  },
   "y_ibit.json": {
    "ok": true,
    "bytes": 82184,
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/IBIT?range=10y&interval=1d"
   },
-  "rss_gnews_btc.xml": {
+  "rss_gnews_macro.xml": {
    "ok": true,
-   "bytes": 128401,
-   "url": "https://news.google.com/rss/search?q=bitcoin+when:3d&hl=en-US&gl=US&ceid=US:en"
-  },
-  "rss_gnews_tt.xml": {
-   "ok": true,
-   "bytes": 102603,
-   "url": "https://news.google.com/rss/search?q=%22token+terminal%22+when:21d&hl=en-US&gl=US&ceid=US:en"
-  },
-  "llama_tvl.json": {
-   "ok": true,
-   "bytes": 125439,
-   "url": "https://api.llama.fi/v2/historicalChainTvl"
+   "bytes": 121194,
+   "url": "https://news.google.com/rss/search?q=treasury+yields+federal+reserve+when:4d&hl=en-US&gl=US&ceid=US:en"
   },
   "rss_gnews_cq.xml": {
    "ok": true,
-   "bytes": 128700,
+   "bytes": 129563,
    "url": "https://news.google.com/rss/search?q=cryptoquant+when:10d&hl=en-US&gl=US&ceid=US:en"
   },
   "y_oil.json": {
@@ -206,80 +206,90 @@
    "bytes": 266871,
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=10y&interval=1d"
   },
-  "rss_gnews_macro.xml": {
+  "rss_gnews_btc.xml": {
    "ok": true,
-   "bytes": 124901,
-   "url": "https://news.google.com/rss/search?q=treasury+yields+federal+reserve+when:4d&hl=en-US&gl=US&ceid=US:en"
-  },
-  "mempool_fees.json": {
-   "ok": true,
-   "bytes": 74,
-   "url": "https://mempool.space/api/v1/fees/recommended"
-  },
-  "llama_dex.json": {
-   "ok": true,
-   "bytes": 2866407,
-   "url": "https://api.llama.fi/overview/dexs?excludeTotalDataChart=false&excludeTotalDataChartBreakdown=true"
-  },
-  "llama_fees.json": {
-   "ok": true,
-   "bytes": 7014385,
-   "url": "https://api.llama.fi/overview/fees?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true"
-  },
-  "llama_stable.json": {
-   "ok": true,
-   "bytes": 1419314,
-   "url": "https://stablecoins.llama.fi/stablecoincharts/all"
-  },
-  "deribit_fut.json": {
-   "ok": true,
-   "bytes": 8086,
-   "url": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=BTC&kind=future"
+   "bytes": 127672,
+   "url": "https://news.google.com/rss/search?q=bitcoin+when:3d&hl=en-US&gl=US&ceid=US:en"
   },
   "deribit_opts.json": {
    "ok": true,
-   "bytes": 521091,
+   "bytes": 523047,
    "url": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=BTC&kind=option"
+  },
+  "dvol.json": {
+   "ok": true,
+   "bytes": 35833,
+   "url": "https://www.deribit.com/api/v2/public/get_volatility_index_data?currency=BTC&start_timestamp=1720506831750&end_timestamp=1798266831750&resolution=1D"
+  },
+  "llama_dex.json": {
+   "ok": true,
+   "bytes": 2869581,
+   "url": "https://api.llama.fi/overview/dexs?excludeTotalDataChart=false&excludeTotalDataChartBreakdown=true"
+  },
+  "llama_tvl.json": {
+   "ok": true,
+   "bytes": 125477,
+   "url": "https://api.llama.fi/v2/historicalChainTvl"
+  },
+  "deribit_fut.json": {
+   "ok": true,
+   "bytes": 8092,
+   "url": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=BTC&kind=future"
   },
   "cal_this.json": {
    "ok": true,
    "bytes": 6819,
    "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
-  "fred_USREC.csv": {
+  "llama_stable.json": {
    "ok": true,
-   "bytes": 26855,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=USREC"
+   "bytes": 1421008,
+   "url": "https://stablecoins.llama.fi/stablecoincharts/all"
+  },
+  "llama_fees.json": {
+   "ok": true,
+   "bytes": 7027454,
+   "url": "https://api.llama.fi/overview/fees?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true"
+  },
+  "etf_btc.html": {
+   "ok": true,
+   "bytes": 1252270,
+   "url": "https://cryptoetf.today/en/bitcoin-etf-flows"
+  },
+  "polymarket_fed.json": {
+   "ok": true,
+   "bytes": 810711,
+   "url": "https://gamma-api.polymarket.com/public-search?q=fed%20rate&limit_per_type=20&events_status=active"
+  },
+  "polymarket.json": {
+   "ok": true,
+   "bytes": 1368011,
+   "url": "https://gamma-api.polymarket.com/public-search?q=bitcoin&limit_per_type=30&events_status=active"
+  },
+  "premium.json": {
+   "ok": true,
+   "bytes": 219287,
+   "url": "https://fapi.binance.com/fapi/v1/premiumIndex"
   },
   "etf_page.html": {
    "ok": true,
-   "bytes": 625988,
+   "bytes": 629325,
    "url": "https://cryptoetf.today"
-  },
-  "fng.json": {
-   "ok": true,
-   "bytes": 306331,
-   "url": "https://api.alternative.me/fng/?limit=0"
   },
   "tokenterminal.html": {
    "ok": true,
    "bytes": 357190,
    "url": "https://tokenterminal.com/explorer"
   },
-  "etf_btc.html": {
-   "ok": true,
-   "bytes": 1252281,
-   "url": "https://cryptoetf.today/en/bitcoin-etf-flows"
-  },
-  "premium.json": {
-   "ok": true,
-   "bytes": 219264,
-   "url": "https://fapi.binance.com/fapi/v1/premiumIndex"
-  },
   "fticker.json": {
    "ok": true,
-   "bytes": 310690,
+   "bytes": 310859,
    "url": "https://fapi.binance.com/fapi/v1/ticker/24hr"
+  },
+  "btc_funding.json": {
+   "ok": true,
+   "bytes": 63045,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&limit=1000"
   },
   "btc_1w.json": {
    "ok": true,
@@ -291,65 +301,40 @@
    "bytes": 181884,
    "url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=4h&limit=1000"
   },
-  "polymarket.json": {
-   "ok": true,
-   "bytes": 1280498,
-   "url": "https://gamma-api.polymarket.com/public-search?q=bitcoin&limit_per_type=30&events_status=active"
-  },
-  "btc_funding.json": {
-   "ok": true,
-   "bytes": 63045,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&limit=1000"
-  },
-  "polymarket_fed.json": {
-   "ok": true,
-   "bytes": 814054,
-   "url": "https://gamma-api.polymarket.com/public-search?q=fed%20rate&limit_per_type=20&events_status=active"
-  },
   "cg_global.json": {
    "ok": true,
-   "bytes": 3735,
+   "bytes": 3723,
    "url": "https://api.coingecko.com/api/v3/global"
-  },
-  "y_vix.json": {
-   "ok": true,
-   "bytes": 266141,
-   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=10y&interval=1d"
-  },
-  "llama_rev.json": {
-   "ok": true,
-   "bytes": 6588179,
-   "url": "https://api.llama.fi/overview/fees?excludeTotalDataChart=false&excludeTotalDataChartBreakdown=true&dataType=dailyRevenue"
-  },
-  "bg_sopr.json": {
-   "ok": true,
-   "bytes": 76954,
-   "url": "https://bitcoin-data.com/v1/sopr"
-  },
-  "llama_protocols.json": {
-   "ok": true,
-   "bytes": 10000825,
-   "url": "https://api.llama.fi/protocols"
   },
   "cftc.json": {
    "ok": true,
    "bytes": 489360,
    "url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?$limit=160&cftc_contract_market_code=133741&$order=report_date_as_yyyy_mm_dd%20DESC"
   },
+  "fng.json": {
+   "ok": true,
+   "bytes": 306430,
+   "url": "https://api.alternative.me/fng/?limit=0"
+  },
+  "bg_sopr.json": {
+   "ok": true,
+   "bytes": 76954,
+   "url": "https://bitcoin-data.com/v1/sopr"
+  },
   "cm_eth.json": {
    "ok": true,
-   "rows": 4011,
+   "rows": 4012,
    "url": "community-api.coinmetrics.io"
+  },
+  "llama_protocols.json": {
+   "ok": true,
+   "bytes": 10015120,
+   "url": "https://api.llama.fi/protocols"
   },
   "cm_btc.json": {
    "ok": true,
-   "rows": 6021,
+   "rows": 6022,
    "url": "community-api.coinmetrics.io"
-  },
-  "dvol.json": {
-   "ok": true,
-   "bytes": 35834,
-   "url": "https://www.deribit.com/api/v2/public/get_volatility_index_data?currency=BTC&start_timestamp=1720437108666&end_timestamp=1798197108666&resolution=1D"
   },
   "bg_sth-sopr.json": {
    "ok": true,
@@ -358,32 +343,42 @@
   },
   "cg_markets.json": {
    "ok": true,
-   "bytes": 140027,
+   "bytes": 141904,
    "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=150&price_change_percentage=7d,30d,1y"
   },
   "bg_sth-mvrv.json": {
    "ok": true,
-   "bytes": 81325,
+   "bytes": 81326,
    "url": "https://bitcoin-data.com/v1/sth-mvrv"
+  },
+  "llama_rev.json": {
+   "ok": true,
+   "bytes": 6602977,
+   "url": "https://api.llama.fi/overview/fees?excludeTotalDataChart=false&excludeTotalDataChartBreakdown=true&dataType=dailyRevenue"
+  },
+  "rss_gnews_tt.xml": {
+   "ok": true,
+   "bytes": 96920,
+   "url": "https://news.google.com/rss/search?q=%22token+terminal%22+when:21d&hl=en-US&gl=US&ceid=US:en"
   },
   "bg_sth-realized-price.json": {
    "ok": true,
-   "bytes": 102835,
+   "bytes": 103918,
    "url": "https://bitcoin-data.com/v1/sth-realized-price"
   },
   "cg_trending.json": {
    "ok": true,
-   "bytes": 72333,
+   "bytes": 75103,
    "url": "https://api.coingecko.com/api/v3/search/trending"
   },
   "bg_lth-realized-price.json": {
    "ok": true,
-   "bytes": 102667,
+   "bytes": 103750,
    "url": "https://bitcoin-data.com/v1/lth-realized-price"
   },
   "bg_realized-price.json": {
    "ok": true,
-   "bytes": 92051,
+   "bytes": 92052,
    "url": "https://bitcoin-data.com/v1/realized-price"
   },
   "bg_nupl.json": {
@@ -392,55 +387,79 @@
    "url": "https://bitcoin-data.com/v1/nupl"
   },
   "bg_puell-multiple.json": {
-   "ok": false,
-   "error": "HTTP Error 429: ",
-   "url": "https://bitcoin-data.com/v1/puell-multiple",
-   "stale_copy": true
+   "ok": true,
+   "bytes": 90058,
+   "url": "https://bitcoin-data.com/v1/puell-multiple"
   },
   "bg_reserve-risk.json": {
-   "ok": false,
-   "error": "HTTP Error 429: ",
-   "url": "https://bitcoin-data.com/v1/reserve-risk",
-   "stale_copy": true
+   "ok": true,
+   "bytes": 95293,
+   "url": "https://bitcoin-data.com/v1/reserve-risk"
+  },
+  "mempool_fees.json": {
+   "ok": true,
+   "bytes": 74,
+   "url": "https://mempool.space/api/v1/fees/recommended"
   },
   "mempool_diff.json": {
    "ok": true,
-   "bytes": 346,
+   "bytes": 345,
    "url": "https://mempool.space/api/v1/difficulty-adjustment"
   },
   "bg_etf-flow-btc.json": {
-   "ok": false,
-   "error": "HTTP Error 429: ",
-   "url": "https://bitcoin-data.com/v1/etf-flow-btc",
-   "stale_copy": true
+   "ok": true,
+   "bytes": 49544,
+   "url": "https://bitcoin-data.com/v1/etf-flow-btc"
   },
   "bg_supply-profit.json": {
-   "ok": false,
-   "error": "HTTP Error 429: ",
-   "url": "https://bitcoin-data.com/v1/supply-profit",
-   "stale_copy": true
+   "ok": true,
+   "bytes": 112164,
+   "url": "https://bitcoin-data.com/v1/supply-profit"
   },
   "bg_lth-sopr.json": {
-   "ok": false,
-   "error": "HTTP Error 429: ",
-   "url": "https://bitcoin-data.com/v1/lth-sopr",
-   "stale_copy": true
+   "ok": true,
+   "bytes": 81273,
+   "url": "https://bitcoin-data.com/v1/lth-sopr"
   },
   "bg_true-market-mean.json": {
-   "ok": false,
-   "error": "HTTP Error 429: ",
-   "url": "https://bitcoin-data.com/v1/true-market-mean",
-   "stale_copy": true
-  },
-  "oi_BTCUSDT.json": {
    "ok": true,
-   "bytes": 5126,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=BTCUSDT&period=1d&limit=30"
+   "bytes": 94440,
+   "url": "https://bitcoin-data.com/v1/true-market-mean"
+  },
+  "k_ZECUSDT.json": {
+   "ok": true,
+   "bytes": 70699,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ZECUSDT&interval=1d&limit=500"
+  },
+  "ls_SOLUSDT.json": {
+   "ok": true,
+   "bytes": 3601,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=SOLUSDT&period=1d&limit=30"
+  },
+  "ls_BTCUSDT.json": {
+   "ok": true,
+   "bytes": 3601,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=1d&limit=30"
+  },
+  "ls_ETHUSDT.json": {
+   "ok": true,
+   "bytes": 3601,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=ETHUSDT&period=1d&limit=30"
+  },
+  "ls_ZECUSDT.json": {
+   "ok": true,
+   "bytes": 3601,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=ZECUSDT&period=1d&limit=30"
   },
   "oi_ETHUSDT.json": {
    "ok": true,
    "bytes": 5191,
    "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=ETHUSDT&period=1d&limit=30"
+  },
+  "k_BTCUSDT.json": {
+   "ok": true,
+   "bytes": 75251,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1d&limit=500"
   },
   "oi_ZECUSDT.json": {
    "ok": true,
@@ -452,289 +471,204 @@
    "bytes": 5166,
    "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=SOLUSDT&period=1d&limit=30"
   },
-  "ls_SOLUSDT.json": {
-   "ok": true,
-   "bytes": 3601,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=SOLUSDT&period=1d&limit=30"
-  },
-  "k_BTCUSDT.json": {
-   "ok": true,
-   "bytes": 75256,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1d&limit=500"
-  },
-  "ls_ETHUSDT.json": {
-   "ok": true,
-   "bytes": 3601,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=ETHUSDT&period=1d&limit=30"
-  },
   "k_SOLUSDT.json": {
    "ok": true,
-   "bytes": 75339,
+   "bytes": 75332,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SOLUSDT&interval=1d&limit=500"
-  },
-  "ls_BTCUSDT.json": {
-   "ok": true,
-   "bytes": 3601,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=1d&limit=30"
-  },
-  "ls_ZECUSDT.json": {
-   "ok": true,
-   "bytes": 3601,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=ZECUSDT&period=1d&limit=30"
-  },
-  "k_ZECUSDT.json": {
-   "ok": true,
-   "bytes": 70688,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ZECUSDT&interval=1d&limit=500"
   },
   "k_ETHUSDT.json": {
    "ok": true,
-   "bytes": 74289,
+   "bytes": 74285,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1d&limit=500"
+  },
+  "oi_BTCUSDT.json": {
+   "ok": true,
+   "bytes": 5127,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=BTCUSDT&period=1d&limit=30"
+  },
+  "k_SKYAIUSDT.json": {
+   "ok": true,
+   "bytes": 74057,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SKYAIUSDT&interval=1d&limit=500"
+  },
+  "ls_CATIUSDT.json": {
+   "ok": true,
+   "bytes": 3631,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=CATIUSDT&period=1d&limit=30"
+  },
+  "oi_SKYAIUSDT.json": {
+   "ok": true,
+   "bytes": 5263,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=SKYAIUSDT&period=1d&limit=30"
+  },
+  "oi_CATIUSDT.json": {
+   "ok": true,
+   "bytes": 5162,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=CATIUSDT&period=1d&limit=30"
   },
   "oi_XRPUSDT.json": {
    "ok": true,
    "bytes": 5281,
    "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=XRPUSDT&period=1d&limit=30"
   },
-  "oi_SKYAIUSDT.json": {
-   "ok": true,
-   "bytes": 5262,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=SKYAIUSDT&period=1d&limit=30"
-  },
   "ls_SKYAIUSDT.json": {
    "ok": true,
    "bytes": 3661,
    "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=SKYAIUSDT&period=1d&limit=30"
-  },
-  "k_SKYAIUSDT.json": {
-   "ok": true,
-   "bytes": 74052,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SKYAIUSDT&interval=1d&limit=500"
   },
   "ls_XRPUSDT.json": {
    "ok": true,
    "bytes": 3601,
    "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=XRPUSDT&period=1d&limit=30"
   },
+  "oi_HYPEUSDT.json": {
+   "ok": true,
+   "bytes": 5191,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=HYPEUSDT&period=1d&limit=30"
+  },
+  "k_CATIUSDT.json": {
+   "ok": true,
+   "bytes": 72678,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=CATIUSDT&interval=1d&limit=500"
+  },
+  "ls_HYPEUSDT.json": {
+   "ok": true,
+   "bytes": 3631,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=HYPEUSDT&period=1d&limit=30"
+  },
   "k_XRPUSDT.json": {
    "ok": true,
-   "bytes": 71165,
+   "bytes": 71160,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=XRPUSDT&interval=1d&limit=500"
   },
   "k_HYPEUSDT.json": {
    "ok": true,
-   "bytes": 76195,
+   "bytes": 76192,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=HYPEUSDT&interval=1d&limit=500"
-  },
-  "oi_BTWUSDT.json": {
-   "ok": true,
-   "bytes": 5191,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=BTWUSDT&period=1d&limit=30"
-  },
-  "ls_BTWUSDT.json": {
-   "ok": true,
-   "bytes": 3601,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=BTWUSDT&period=1d&limit=30"
-  },
-  "k_BTWUSDT.json": {
-   "ok": true,
-   "bytes": 31015,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTWUSDT&interval=1d&limit=500"
-  },
-  "oi_DOGEUSDT.json": {
-   "ok": true,
-   "bytes": 5367,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=DOGEUSDT&period=1d&limit=30"
-  },
-  "oi_BNBUSDT.json": {
-   "ok": true,
-   "bytes": 5131,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=BNBUSDT&period=1d&limit=30"
-  },
-  "oi_STRKUSDT.json": {
-   "ok": true,
-   "bytes": 5247,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=STRKUSDT&period=1d&limit=30"
-  },
-  "ls_BNBUSDT.json": {
-   "ok": true,
-   "bytes": 3601,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=BNBUSDT&period=1d&limit=30"
-  },
-  "k_BNBUSDT.json": {
-   "ok": true,
-   "bytes": 71012,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BNBUSDT&interval=1d&limit=500"
-  },
-  "k_STRKUSDT.json": {
-   "ok": true,
-   "bytes": 78026,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=STRKUSDT&interval=1d&limit=500"
-  },
-  "ls_STRKUSDT.json": {
-   "ok": true,
-   "bytes": 3631,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=STRKUSDT&period=1d&limit=30"
-  },
-  "ls_DOGEUSDT.json": {
-   "ok": true,
-   "bytes": 3631,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=DOGEUSDT&period=1d&limit=30"
-  },
-  "k_DOGEUSDT.json": {
-   "ok": true,
-   "bytes": 74914,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=DOGEUSDT&interval=1d&limit=500"
   },
   "k_HOMEUSDT.json": {
    "ok": true,
-   "bytes": 74356,
+   "bytes": 74361,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=HOMEUSDT&interval=1d&limit=500"
-  },
-  "oi_HOMEUSDT.json": {
-   "ok": true,
-   "bytes": 5229,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=HOMEUSDT&period=1d&limit=30"
   },
   "ls_HOMEUSDT.json": {
    "ok": true,
    "bytes": 3631,
    "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=HOMEUSDT&period=1d&limit=30"
   },
-  "oi_4USDT.json": {
+  "oi_DOGEUSDT.json": {
    "ok": true,
-   "bytes": 5131,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=4USDT&period=1d&limit=30"
+   "bytes": 5367,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=DOGEUSDT&period=1d&limit=30"
   },
-  "k_NEARUSDT.json": {
+  "k_DOGEUSDT.json": {
    "ok": true,
-   "bytes": 66312,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=NEARUSDT&interval=1d&limit=500"
+   "bytes": 74909,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=DOGEUSDT&interval=1d&limit=500"
   },
-  "k_4USDT.json": {
+  "oi_HOMEUSDT.json": {
    "ok": true,
-   "bytes": 66316,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=4USDT&interval=1d&limit=500"
+   "bytes": 5231,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=HOMEUSDT&period=1d&limit=30"
   },
-  "k_ENAUSDT.json": {
-   "ok": true,
-   "bytes": 76528,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ENAUSDT&interval=1d&limit=500"
-  },
-  "oi_NEARUSDT.json": {
-   "ok": true,
-   "bytes": 5250,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=NEARUSDT&period=1d&limit=30"
-  },
-  "ls_NEARUSDT.json": {
+  "ls_DOGEUSDT.json": {
    "ok": true,
    "bytes": 3631,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=NEARUSDT&period=1d&limit=30"
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=DOGEUSDT&period=1d&limit=30"
   },
-  "oi_ENAUSDT.json": {
+  "oi_BNBUSDT.json": {
    "ok": true,
-   "bytes": 5251,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=ENAUSDT&period=1d&limit=30"
+   "bytes": 5131,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=BNBUSDT&period=1d&limit=30"
   },
-  "ls_ENAUSDT.json": {
+  "k_BNBUSDT.json": {
+   "ok": true,
+   "bytes": 71008,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BNBUSDT&interval=1d&limit=500"
+  },
+  "ls_BTWUSDT.json": {
    "ok": true,
    "bytes": 3601,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=ENAUSDT&period=1d&limit=30"
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=BTWUSDT&period=1d&limit=30"
   },
-  "k_1000PEPEUSDT.json": {
+  "ls_BNBUSDT.json": {
    "ok": true,
-   "bytes": 78832,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=1000PEPEUSDT&interval=1d&limit=500"
+   "bytes": 3601,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=BNBUSDT&period=1d&limit=30"
   },
-  "ls_1000PEPEUSDT.json": {
+  "oi_BTWUSDT.json": {
    "ok": true,
-   "bytes": 3751,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=1000PEPEUSDT&period=1d&limit=30"
+   "bytes": 5191,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=BTWUSDT&period=1d&limit=30"
+  },
+  "k_BTWUSDT.json": {
+   "ok": true,
+   "bytes": 31166,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTWUSDT&interval=1d&limit=500"
+  },
+  "k_ATUSDT.json": {
+   "ok": true,
+   "bytes": 62056,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ATUSDT&interval=1d&limit=500"
+  },
+  "oi_ATUSDT.json": {
+   "ok": true,
+   "bytes": 5118,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=ATUSDT&period=1d&limit=30"
+  },
+  "k_GWEIUSDT.json": {
+   "ok": true,
+   "bytes": 49342,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=GWEIUSDT&interval=1d&limit=500"
   },
   "oi_1000PEPEUSDT.json": {
    "ok": true,
    "bytes": 5491,
    "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=1000PEPEUSDT&period=1d&limit=30"
   },
-  "oi_INITUSDT.json": {
+  "ls_1000PEPEUSDT.json": {
    "ok": true,
-   "bytes": 5185,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=INITUSDT&period=1d&limit=30"
+   "bytes": 3751,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=1000PEPEUSDT&period=1d&limit=30"
   },
-  "ls_INITUSDT.json": {
-   "ok": true,
-   "bytes": 3631,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=INITUSDT&period=1d&limit=30"
-  },
-  "oi_PUMPUSDT.json": {
-   "ok": true,
-   "bytes": 5371,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=PUMPUSDT&period=1d&limit=30"
-  },
-  "ls_PUMPUSDT.json": {
+  "ls_GWEIUSDT.json": {
    "ok": true,
    "bytes": 3631,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=PUMPUSDT&period=1d&limit=30"
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=GWEIUSDT&period=1d&limit=30"
   },
-  "k_INITUSDT.json": {
-   "ok": true,
-   "bytes": 73387,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=INITUSDT&interval=1d&limit=500"
-  },
-  "k_PUMPUSDT.json": {
-   "ok": true,
-   "bytes": 78035,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=PUMPUSDT&interval=1d&limit=500"
-  },
-  "ls_4USDT.json": {
-   "ok": true,
-   "bytes": 3541,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=4USDT&period=1d&limit=30"
-  },
-  "k_ADAUSDT.json": {
-   "ok": true,
-   "bytes": 70375,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ADAUSDT&interval=1d&limit=500"
-  },
-  "oi_ADAUSDT.json": {
-   "ok": true,
-   "bytes": 5251,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=ADAUSDT&period=1d&limit=30"
-  },
-  "ls_WLDUSDT.json": {
-   "ok": true,
-   "bytes": 3601,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=WLDUSDT&period=1d&limit=30"
-  },
-  "ls_ADAUSDT.json": {
-   "ok": true,
-   "bytes": 3601,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=ADAUSDT&period=1d&limit=30"
-  },
-  "k_ZILUSDT.json": {
-   "ok": true,
-   "bytes": 70844,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ZILUSDT&interval=1d&limit=500"
-  },
-  "oi_ZILUSDT.json": {
-   "ok": true,
-   "bytes": 5251,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=ZILUSDT&period=1d&limit=30"
-  },
-  "k_WLDUSDT.json": {
-   "ok": true,
-   "bytes": 75863,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=WLDUSDT&interval=1d&limit=500"
-  },
-  "oi_WLDUSDT.json": {
+  "oi_GWEIUSDT.json": {
    "ok": true,
    "bytes": 5221,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=WLDUSDT&period=1d&limit=30"
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=GWEIUSDT&period=1d&limit=30"
+  },
+  "k_1000PEPEUSDT.json": {
+   "ok": true,
+   "bytes": 78828,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=1000PEPEUSDT&interval=1d&limit=500"
+  },
+  "ls_STRKUSDT.json": {
+   "ok": true,
+   "bytes": 3631,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=STRKUSDT&period=1d&limit=30"
+  },
+  "oi_STRKUSDT.json": {
+   "ok": true,
+   "bytes": 5247,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=STRKUSDT&period=1d&limit=30"
+  },
+  "ls_ATUSDT.json": {
+   "ok": true,
+   "bytes": 3571,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=ATUSDT&period=1d&limit=30"
+  },
+  "k_STRKUSDT.json": {
+   "ok": true,
+   "bytes": 78028,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=STRKUSDT&interval=1d&limit=500"
   },
   "k_SUPERUSDT.json": {
    "ok": true,
-   "bytes": 72755,
+   "bytes": 72756,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SUPERUSDT&interval=1d&limit=500"
   },
   "oi_SUPERUSDT.json": {
@@ -742,654 +676,724 @@
    "bytes": 5191,
    "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=SUPERUSDT&period=1d&limit=30"
   },
-  "oi_SUIUSDT.json": {
+  "oi_ENAUSDT.json": {
    "ok": true,
-   "bytes": 5191,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=SUIUSDT&period=1d&limit=30"
+   "bytes": 5251,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=ENAUSDT&period=1d&limit=30"
+  },
+  "ls_NEARUSDT.json": {
+   "ok": true,
+   "bytes": 3631,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=NEARUSDT&period=1d&limit=30"
+  },
+  "k_ENAUSDT.json": {
+   "ok": true,
+   "bytes": 76526,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ENAUSDT&interval=1d&limit=500"
+  },
+  "ls_ENAUSDT.json": {
+   "ok": true,
+   "bytes": 3601,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=ENAUSDT&period=1d&limit=30"
+  },
+  "oi_NEARUSDT.json": {
+   "ok": true,
+   "bytes": 5250,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=NEARUSDT&period=1d&limit=30"
+  },
+  "k_NEARUSDT.json": {
+   "ok": true,
+   "bytes": 66310,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=NEARUSDT&interval=1d&limit=500"
+  },
+  "ls_MOVEUSDT.json": {
+   "ok": true,
+   "bytes": 3631,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=MOVEUSDT&period=1d&limit=30"
+  },
+  "oi_MOVEUSDT.json": {
+   "ok": true,
+   "bytes": 5219,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=MOVEUSDT&period=1d&limit=30"
   },
   "ls_SUPERUSDT.json": {
    "ok": true,
    "bytes": 3661,
    "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=SUPERUSDT&period=1d&limit=30"
   },
-  "k_SUIUSDT.json": {
+  "k_MOVEUSDT.json": {
    "ok": true,
-   "bytes": 76127,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SUIUSDT&interval=1d&limit=500"
-  },
-  "ls_BIRBUSDT.json": {
-   "ok": true,
-   "bytes": 3631,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=BIRBUSDT&period=1d&limit=30"
-  },
-  "oi_BIRBUSDT.json": {
-   "ok": true,
-   "bytes": 5161,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=BIRBUSDT&period=1d&limit=30"
-  },
-  "k_BIRBUSDT.json": {
-   "ok": true,
-   "bytes": 48386,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BIRBUSDT&interval=1d&limit=500"
-  },
-  "k_LINKUSDT.json": {
-   "ok": true,
-   "bytes": 68686,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=LINKUSDT&interval=1d&limit=500"
-  },
-  "oi_LINKUSDT.json": {
-   "ok": true,
-   "bytes": 5161,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=LINKUSDT&period=1d&limit=30"
-  },
-  "oi_HYPEUSDT.json": {
-   "ok": true,
-   "bytes": 5191,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=HYPEUSDT&period=1d&limit=30"
-  },
-  "oi_DIAUSDT.json": {
-   "ok": true,
-   "bytes": 5075,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=DIAUSDT&period=1d&limit=30"
-  },
-  "k_DIAUSDT.json": {
-   "ok": true,
-   "bytes": 71719,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=DIAUSDT&interval=1d&limit=500"
-  },
-  "ls_DIAUSDT.json": {
-   "ok": true,
-   "bytes": 3601,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=DIAUSDT&period=1d&limit=30"
-  },
-  "ls_HYPEUSDT.json": {
-   "ok": true,
-   "bytes": 3631,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=HYPEUSDT&period=1d&limit=30"
-  },
-  "ls_LINKUSDT.json": {
-   "ok": true,
-   "bytes": 3631,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=LINKUSDT&period=1d&limit=30"
-  },
-  "k_ESPORTSUSDT.json": {
-   "ok": true,
-   "bytes": 73790,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ESPORTSUSDT&interval=1d&limit=500"
-  },
-  "oi_ESPORTSUSDT.json": {
-   "ok": true,
-   "bytes": 5281,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=ESPORTSUSDT&period=1d&limit=30"
-  },
-  "ls_ESPORTSUSDT.json": {
-   "ok": true,
-   "bytes": 3721,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=ESPORTSUSDT&period=1d&limit=30"
-  },
-  "k_UNIUSDT.json": {
-   "ok": true,
-   "bytes": 65703,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=UNIUSDT&interval=1d&limit=500"
-  },
-  "oi_UNIUSDT.json": {
-   "ok": true,
-   "bytes": 5161,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=UNIUSDT&period=1d&limit=30"
-  },
-  "oi_RIVERUSDT.json": {
-   "ok": true,
-   "bytes": 5158,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=RIVERUSDT&period=1d&limit=30"
-  },
-  "k_RIVERUSDT.json": {
-   "ok": true,
-   "bytes": 64738,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=RIVERUSDT&interval=1d&limit=500"
-  },
-  "ls_RIVERUSDT.json": {
-   "ok": true,
-   "bytes": 3661,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=RIVERUSDT&period=1d&limit=30"
-  },
-  "ls_UNIUSDT.json": {
-   "ok": true,
-   "bytes": 3601,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=UNIUSDT&period=1d&limit=30"
-  },
-  "k_GALAUSDT.json": {
-   "ok": true,
-   "bytes": 72872,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=GALAUSDT&interval=1d&limit=500"
-  },
-  "oi_GALAUSDT.json": {
-   "ok": true,
-   "bytes": 5281,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=GALAUSDT&period=1d&limit=30"
-  },
-  "k_OUSDT.json": {
-   "ok": true,
-   "bytes": 26939,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=OUSDT&interval=1d&limit=500"
-  },
-  "ls_GALAUSDT.json": {
-   "ok": true,
-   "bytes": 3631,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=GALAUSDT&period=1d&limit=30"
-  },
-  "ls_OUSDT.json": {
-   "ok": true,
-   "bytes": 3541,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=OUSDT&period=1d&limit=30"
-  },
-  "oi_OUSDT.json": {
-   "ok": true,
-   "bytes": 5086,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=OUSDT&period=1d&limit=30"
-  },
-  "oi_AAVEUSDT.json": {
-   "ok": true,
-   "bytes": 5101,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=AAVEUSDT&period=1d&limit=30"
-  },
-  "k_AAVEUSDT.json": {
-   "ok": true,
-   "bytes": 67282,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=AAVEUSDT&interval=1d&limit=500"
-  },
-  "ls_BABYUSDT.json": {
-   "ok": true,
-   "bytes": 3631,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=BABYUSDT&period=1d&limit=30"
-  },
-  "ls_AAVEUSDT.json": {
-   "ok": true,
-   "bytes": 3631,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=AAVEUSDT&period=1d&limit=30"
-  },
-  "k_BABYUSDT.json": {
-   "ok": true,
-   "bytes": 73899,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BABYUSDT&interval=1d&limit=500"
-  },
-  "k_TAOUSDT.json": {
-   "ok": true,
-   "bytes": 69092,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=TAOUSDT&interval=1d&limit=500"
-  },
-  "oi_TAOUSDT.json": {
-   "ok": true,
-   "bytes": 5071,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=TAOUSDT&period=1d&limit=30"
-  },
-  "ls_TAOUSDT.json": {
-   "ok": true,
-   "bytes": 3601,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=TAOUSDT&period=1d&limit=30"
-  },
-  "k_LTCUSDT.json": {
-   "ok": true,
-   "bytes": 67623,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=LTCUSDT&interval=1d&limit=500"
-  },
-  "ls_LTCUSDT.json": {
-   "ok": true,
-   "bytes": 3601,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=LTCUSDT&period=1d&limit=30"
-  },
-  "oi_LTCUSDT.json": {
-   "ok": true,
-   "bytes": 5088,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=LTCUSDT&period=1d&limit=30"
-  },
-  "oi_AVAXUSDT.json": {
-   "ok": true,
-   "bytes": 5161,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=AVAXUSDT&period=1d&limit=30"
-  },
-  "ls_AVAXUSDT.json": {
-   "ok": true,
-   "bytes": 3631,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=AVAXUSDT&period=1d&limit=30"
-  },
-  "k_AVAXUSDT.json": {
-   "ok": true,
-   "bytes": 66400,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=AVAXUSDT&interval=1d&limit=500"
-  },
-  "oi_POWRUSDT.json": {
-   "ok": true,
-   "bytes": 5131,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=POWRUSDT&period=1d&limit=30"
-  },
-  "k_POWRUSDT.json": {
-   "ok": true,
-   "bytes": 72094,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=POWRUSDT&interval=1d&limit=500"
-  },
-  "ls_POWRUSDT.json": {
-   "ok": true,
-   "bytes": 3631,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=POWRUSDT&period=1d&limit=30"
-  },
-  "oi_VVVUSDT.json": {
-   "ok": true,
-   "bytes": 5077,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=VVVUSDT&period=1d&limit=30"
-  },
-  "k_VVVUSDT.json": {
-   "ok": true,
-   "bytes": 75733,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=VVVUSDT&interval=1d&limit=500"
-  },
-  "oi_CATIUSDT.json": {
-   "ok": true,
-   "bytes": 5161,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=CATIUSDT&period=1d&limit=30"
-  },
-  "ls_VVVUSDT.json": {
-   "ok": true,
-   "bytes": 3601,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=VVVUSDT&period=1d&limit=30"
-  },
-  "k_CATIUSDT.json": {
-   "ok": true,
-   "bytes": 72667,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=CATIUSDT&interval=1d&limit=500"
-  },
-  "ls_CATIUSDT.json": {
-   "ok": true,
-   "bytes": 3631,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=CATIUSDT&period=1d&limit=30"
-  },
-  "k_INJUSDT.json": {
-   "ok": true,
-   "bytes": 73915,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=INJUSDT&interval=1d&limit=500"
-  },
-  "oi_INJUSDT.json": {
-   "ok": true,
-   "bytes": 5101,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=INJUSDT&period=1d&limit=30"
-  },
-  "ls_ZILUSDT.json": {
-   "ok": true,
-   "bytes": 3601,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=ZILUSDT&period=1d&limit=30"
-  },
-  "oi_XMRUSDT.json": {
-   "ok": true,
-   "bytes": 5042,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=XMRUSDT&period=1d&limit=30"
-  },
-  "ls_XMRUSDT.json": {
-   "ok": true,
-   "bytes": 3601,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=XMRUSDT&period=1d&limit=30"
+   "bytes": 73982,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=MOVEUSDT&interval=1d&limit=500"
   },
   "k_EVAAUSDT.json": {
    "ok": true,
-   "bytes": 65708,
+   "bytes": 65858,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=EVAAUSDT&interval=1d&limit=500"
-  },
-  "ls_INJUSDT.json": {
-   "ok": true,
-   "bytes": 3601,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=INJUSDT&period=1d&limit=30"
-  },
-  "ls_EVAAUSDT.json": {
-   "ok": true,
-   "bytes": 3631,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=EVAAUSDT&period=1d&limit=30"
   },
   "oi_EVAAUSDT.json": {
    "ok": true,
    "bytes": 5163,
    "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=EVAAUSDT&period=1d&limit=30"
   },
-  "oi_FRAXUSDT.json": {
-   "ok": true,
-   "bytes": 5129,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=FRAXUSDT&period=1d&limit=30"
-  },
-  "k_FRAXUSDT.json": {
-   "ok": true,
-   "bytes": 49382,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=FRAXUSDT&interval=1d&limit=500"
-  },
-  "k_XMRUSDT.json": {
-   "ok": true,
-   "bytes": 67851,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=XMRUSDT&interval=1d&limit=500"
-  },
-  "ls_FRAXUSDT.json": {
-   "ok": true,
-   "bytes": 3631,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=FRAXUSDT&period=1d&limit=30"
-  },
-  "oi_ONDOUSDT.json": {
-   "ok": true,
-   "bytes": 5226,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=ONDOUSDT&period=1d&limit=30"
-  },
-  "ls_ONDOUSDT.json": {
-   "ok": true,
-   "bytes": 3631,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=ONDOUSDT&period=1d&limit=30"
-  },
-  "k_ONDOUSDT.json": {
-   "ok": true,
-   "bytes": 78113,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ONDOUSDT&interval=1d&limit=500"
-  },
-  "ls_BCHUSDT.json": {
+  "ls_ADAUSDT.json": {
    "ok": true,
    "bytes": 3601,
-   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=BCHUSDT&period=1d&limit=30"
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=ADAUSDT&period=1d&limit=30"
   },
-  "oi_BCHUSDT.json": {
+  "ls_EVAAUSDT.json": {
    "ok": true,
-   "bytes": 5071,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=BCHUSDT&period=1d&limit=30"
+   "bytes": 3631,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=EVAAUSDT&period=1d&limit=30"
   },
-  "k_BCHUSDT.json": {
+  "oi_ADAUSDT.json": {
    "ok": true,
-   "bytes": 68764,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BCHUSDT&interval=1d&limit=500"
+   "bytes": 5251,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=ADAUSDT&period=1d&limit=30"
   },
-  "oi_BABYUSDT.json": {
+  "ls_INITUSDT.json": {
+   "ok": true,
+   "bytes": 3631,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=INITUSDT&period=1d&limit=30"
+  },
+  "oi_INITUSDT.json": {
+   "ok": true,
+   "bytes": 5185,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=INITUSDT&period=1d&limit=30"
+  },
+  "k_ADAUSDT.json": {
+   "ok": true,
+   "bytes": 70369,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ADAUSDT&interval=1d&limit=500"
+  },
+  "k_INITUSDT.json": {
+   "ok": true,
+   "bytes": 73387,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=INITUSDT&interval=1d&limit=500"
+  },
+  "k_WLDUSDT.json": {
+   "ok": true,
+   "bytes": 75862,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=WLDUSDT&interval=1d&limit=500"
+  },
+  "oi_WLDUSDT.json": {
    "ok": true,
    "bytes": 5221,
-   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=BABYUSDT&period=1d&limit=30"
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=WLDUSDT&period=1d&limit=30"
+  },
+  "ls_WLDUSDT.json": {
+   "ok": true,
+   "bytes": 3601,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=WLDUSDT&period=1d&limit=30"
+  },
+  "k_SUIUSDT.json": {
+   "ok": true,
+   "bytes": 76121,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SUIUSDT&interval=1d&limit=500"
+  },
+  "oi_SUIUSDT.json": {
+   "ok": true,
+   "bytes": 5191,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=SUIUSDT&period=1d&limit=30"
   },
   "ls_SUIUSDT.json": {
    "ok": true,
    "bytes": 3601,
    "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=SUIUSDT&period=1d&limit=30"
   },
+  "ls_TAOUSDT.json": {
+   "ok": true,
+   "bytes": 3601,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=TAOUSDT&period=1d&limit=30"
+  },
+  "k_ESPORTSUSDT.json": {
+   "ok": true,
+   "bytes": 73789,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ESPORTSUSDT&interval=1d&limit=500"
+  },
+  "ls_LINKUSDT.json": {
+   "ok": true,
+   "bytes": 3631,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=LINKUSDT&period=1d&limit=30"
+  },
+  "oi_ESPORTSUSDT.json": {
+   "ok": true,
+   "bytes": 5281,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=ESPORTSUSDT&period=1d&limit=30"
+  },
+  "oi_LINKUSDT.json": {
+   "ok": true,
+   "bytes": 5161,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=LINKUSDT&period=1d&limit=30"
+  },
+  "ls_ESPORTSUSDT.json": {
+   "ok": true,
+   "bytes": 3721,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=ESPORTSUSDT&period=1d&limit=30"
+  },
+  "oi_TAOUSDT.json": {
+   "ok": true,
+   "bytes": 5071,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=TAOUSDT&period=1d&limit=30"
+  },
+  "k_LINKUSDT.json": {
+   "ok": true,
+   "bytes": 68674,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=LINKUSDT&interval=1d&limit=500"
+  },
+  "k_TAOUSDT.json": {
+   "ok": true,
+   "bytes": 69092,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=TAOUSDT&interval=1d&limit=500"
+  },
+  "k_4USDT.json": {
+   "ok": true,
+   "bytes": 66467,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=4USDT&interval=1d&limit=500"
+  },
+  "ls_4USDT.json": {
+   "ok": true,
+   "bytes": 3541,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=4USDT&period=1d&limit=30"
+  },
+  "oi_4USDT.json": {
+   "ok": true,
+   "bytes": 5131,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=4USDT&period=1d&limit=30"
+  },
+  "oi_PUMPUSDT.json": {
+   "ok": true,
+   "bytes": 5371,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=PUMPUSDT&period=1d&limit=30"
+  },
+  "oi_RIVERUSDT.json": {
+   "ok": true,
+   "bytes": 5159,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=RIVERUSDT&period=1d&limit=30"
+  },
+  "ls_RIVERUSDT.json": {
+   "ok": true,
+   "bytes": 3661,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=RIVERUSDT&period=1d&limit=30"
+  },
+  "k_AAVEUSDT.json": {
+   "ok": true,
+   "bytes": 67272,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=AAVEUSDT&interval=1d&limit=500"
+  },
+  "ls_PUMPUSDT.json": {
+   "ok": true,
+   "bytes": 3631,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=PUMPUSDT&period=1d&limit=30"
+  },
+  "ls_AAVEUSDT.json": {
+   "ok": true,
+   "bytes": 3631,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=AAVEUSDT&period=1d&limit=30"
+  },
+  "oi_AAVEUSDT.json": {
+   "ok": true,
+   "bytes": 5101,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=AAVEUSDT&period=1d&limit=30"
+  },
+  "k_UNIUSDT.json": {
+   "ok": true,
+   "bytes": 65693,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=UNIUSDT&interval=1d&limit=500"
+  },
+  "k_RIVERUSDT.json": {
+   "ok": true,
+   "bytes": 64886,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=RIVERUSDT&interval=1d&limit=500"
+  },
+  "ls_UNIUSDT.json": {
+   "ok": true,
+   "bytes": 3601,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=UNIUSDT&period=1d&limit=30"
+  },
+  "oi_UNIUSDT.json": {
+   "ok": true,
+   "bytes": 5161,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=UNIUSDT&period=1d&limit=30"
+  },
+  "oi_XMRUSDT.json": {
+   "ok": true,
+   "bytes": 5042,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=XMRUSDT&period=1d&limit=30"
+  },
+  "k_XMRUSDT.json": {
+   "ok": true,
+   "bytes": 67851,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=XMRUSDT&interval=1d&limit=500"
+  },
+  "oi_PLAYUSDT.json": {
+   "ok": true,
+   "bytes": 5221,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=PLAYUSDT&period=1d&limit=30"
+  },
+  "ls_XMRUSDT.json": {
+   "ok": true,
+   "bytes": 3601,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=XMRUSDT&period=1d&limit=30"
+  },
+  "k_PLAYUSDT.json": {
+   "ok": true,
+   "bytes": 73865,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=PLAYUSDT&interval=1d&limit=500"
+  },
+  "oi_AVAXUSDT.json": {
+   "ok": true,
+   "bytes": 5161,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=AVAXUSDT&period=1d&limit=30"
+  },
+  "ls_PLAYUSDT.json": {
+   "ok": true,
+   "bytes": 3631,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=PLAYUSDT&period=1d&limit=30"
+  },
+  "k_AVAXUSDT.json": {
+   "ok": true,
+   "bytes": 66392,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=AVAXUSDT&interval=1d&limit=500"
+  },
+  "oi_CAPUSDT.json": {
+   "ok": true,
+   "bytes": 5221,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=CAPUSDT&period=1d&limit=30"
+  },
+  "ls_CAPUSDT.json": {
+   "ok": true,
+   "bytes": 3601,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=CAPUSDT&period=1d&limit=30"
+  },
+  "ls_AVAXUSDT.json": {
+   "ok": true,
+   "bytes": 3631,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=AVAXUSDT&period=1d&limit=30"
+  },
+  "k_LTCUSDT.json": {
+   "ok": true,
+   "bytes": 67613,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=LTCUSDT&interval=1d&limit=500"
+  },
+  "oi_LTCUSDT.json": {
+   "ok": true,
+   "bytes": 5087,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=LTCUSDT&period=1d&limit=30"
+  },
+  "ls_LTCUSDT.json": {
+   "ok": true,
+   "bytes": 3601,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=LTCUSDT&period=1d&limit=30"
+  },
+  "k_MEUSDT.json": {
+   "ok": true,
+   "bytes": 75887,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=MEUSDT&interval=1d&limit=500"
+  },
+  "ls_MEUSDT.json": {
+   "ok": true,
+   "bytes": 3571,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=MEUSDT&period=1d&limit=30"
+  },
+  "oi_MEUSDT.json": {
+   "ok": true,
+   "bytes": 5102,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=MEUSDT&period=1d&limit=30"
+  },
+  "ls_LITUSDT.json": {
+   "ok": true,
+   "bytes": 3601,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=LITUSDT&period=1d&limit=30"
+  },
+  "oi_LITUSDT.json": {
+   "ok": true,
+   "bytes": 5161,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=LITUSDT&period=1d&limit=30"
+  },
+  "k_LITUSDT.json": {
+   "ok": true,
+   "bytes": 54788,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=LITUSDT&interval=1d&limit=500"
+  },
+  "k_BIRBUSDT.json": {
+   "ok": true,
+   "bytes": 48535,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BIRBUSDT&interval=1d&limit=500"
+  },
+  "oi_BIRBUSDT.json": {
+   "ok": true,
+   "bytes": 5161,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=BIRBUSDT&period=1d&limit=30"
+  },
+  "ls_BIRBUSDT.json": {
+   "ok": true,
+   "bytes": 3631,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=BIRBUSDT&period=1d&limit=30"
+  },
+  "ls_ONDOUSDT.json": {
+   "ok": true,
+   "bytes": 3631,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=ONDOUSDT&period=1d&limit=30"
+  },
+  "k_BCHUSDT.json": {
+   "ok": true,
+   "bytes": 68760,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BCHUSDT&interval=1d&limit=500"
+  },
+  "k_ONDOUSDT.json": {
+   "ok": true,
+   "bytes": 78112,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ONDOUSDT&interval=1d&limit=500"
+  },
+  "oi_ICNTUSDT.json": {
+   "ok": true,
+   "bytes": 5165,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=ICNTUSDT&period=1d&limit=30"
+  },
+  "oi_ONDOUSDT.json": {
+   "ok": true,
+   "bytes": 5227,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=ONDOUSDT&period=1d&limit=30"
+  },
+  "oi_BCHUSDT.json": {
+   "ok": true,
+   "bytes": 5071,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=BCHUSDT&period=1d&limit=30"
+  },
+  "k_ICNTUSDT.json": {
+   "ok": true,
+   "bytes": 72800,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ICNTUSDT&interval=1d&limit=500"
+  },
+  "ls_BCHUSDT.json": {
+   "ok": true,
+   "bytes": 3601,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=BCHUSDT&period=1d&limit=30"
+  },
+  "k_PUMPUSDT.json": {
+   "ok": true,
+   "bytes": 78030,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=PUMPUSDT&interval=1d&limit=500"
+  },
+  "oi_FILUSDT.json": {
+   "ok": true,
+   "bytes": 5161,
+   "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=FILUSDT&period=1d&limit=30"
+  },
+  "ls_FILUSDT.json": {
+   "ok": true,
+   "bytes": 3601,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=FILUSDT&period=1d&limit=30"
+  },
+  "k_FILUSDT.json": {
+   "ok": true,
+   "bytes": 69188,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=FILUSDT&interval=1d&limit=500"
+  },
+  "ls_ICNTUSDT.json": {
+   "ok": true,
+   "bytes": 3631,
+   "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=ICNTUSDT&period=1d&limit=30"
+  },
+  "k_CAPUSDT.json": {
+   "ok": true,
+   "bytes": 27402,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=CAPUSDT&interval=1d&limit=500"
+  },
+  "rev_HYPE.json": {
+   "ok": true,
+   "bytes": 121839,
+   "url": "https://api.llama.fi/summary/fees/hyperliquid?dataType=dailyRevenue"
+  },
   "rev_PUMP.json": {
    "ok": true,
-   "bytes": 132832,
+   "bytes": 133085,
    "url": "https://api.llama.fi/summary/fees/pump?dataType=dailyRevenue"
-  },
-  "rev_SKY.json": {
-   "ok": true,
-   "bytes": 190771,
-   "url": "https://api.llama.fi/summary/fees/sky?dataType=dailyRevenue"
-  },
-  "vk_PUMP.json": {
-   "ok": true,
-   "bytes": 83447,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=PUMPUSDT&interval=1d&limit=1000"
-  },
-  "vk_SKY.json": {
-   "ok": true,
-   "bytes": 69700,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SKYUSDT&interval=1d&limit=1000"
   },
   "vk_HYPE.json": {
    "ok": true,
-   "bytes": 87545,
+   "bytes": 87695,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=HYPEUSDT&interval=1d&limit=1000"
+  },
+  "vk_PUMP.json": {
+   "ok": true,
+   "bytes": 83600,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=PUMPUSDT&interval=1d&limit=1000"
   },
   "vk_AAVE.json": {
    "ok": true,
-   "bytes": 135324,
+   "bytes": 135317,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=AAVEUSDT&interval=1d&limit=1000"
   },
-  "rev_AERO.json": {
+  "rev_AAVE.json": {
    "ok": true,
-   "bytes": 538593,
-   "url": "https://api.llama.fi/summary/fees/aerodrome?dataType=dailyRevenue"
+   "bytes": 760849,
+   "url": "https://api.llama.fi/summary/fees/aave?dataType=dailyRevenue"
+  },
+  "cg_alpha.json": {
+   "ok": true,
+   "bytes": 29071,
+   "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&per_page=100&price_change_percentage=7d,30d,1y&ids=hyperliquid,pump-fun,aave,sky,aerodrome-finance,uniswap,jupiter-exchange-solana,chainlink,lighter,pancakeswap-token,lido-dao,gmx,ether-fi,ethena,pendle,raydium,curve-dao-token,morpho,ondo-finance,cow-protocol,jito-governance-token,dydx-chain,compound-governance-token,ethereum,tron,solana,near,binancecoin,avalanche-2,pax-gold,tether-gold"
   },
   "rev_JUP.json": {
    "ok": true,
-   "bytes": 362379,
+   "bytes": 362965,
    "url": "https://api.llama.fi/summary/fees/jupiter?dataType=dailyRevenue"
+  },
+  "rev_UNI.json": {
+   "ok": true,
+   "bytes": 1284028,
+   "url": "https://api.llama.fi/summary/fees/uniswap?dataType=dailyRevenue"
   },
   "vk_AERO.json": {
    "ok": true,
-   "bytes": 115056,
+   "bytes": 115208,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=AEROUSDT&interval=1d&limit=1000"
   },
   "vk_UNI.json": {
    "ok": true,
-   "bytes": 131707,
+   "bytes": 131701,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=UNIUSDT&interval=1d&limit=1000"
   },
   "vk_JUP.json": {
    "ok": true,
-   "bytes": 149138,
+   "bytes": 149130,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=JUPUSDT&interval=1d&limit=1000"
+  },
+  "llama_holders.json": {
+   "ok": true,
+   "bytes": 3114366,
+   "url": "https://api.llama.fi/overview/fees?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyHoldersRevenue"
   },
   "rev_LINK.json": {
    "ok": true,
-   "bytes": 167071,
+   "bytes": 167305,
    "url": "https://api.llama.fi/summary/fees/chainlink?dataType=dailyRevenue"
   },
-  "rev_LIT.json": {
+  "rev_CAKE.json": {
    "ok": true,
-   "bytes": 64876,
-   "url": "https://api.llama.fi/summary/fees/lighter?dataType=dailyRevenue"
-  },
-  "rev_HYPE.json": {
-   "ok": true,
-   "bytes": 121649,
-   "url": "https://api.llama.fi/summary/fees/hyperliquid?dataType=dailyRevenue"
-  },
-  "cg_alpha.json": {
-   "ok": true,
-   "bytes": 28675,
-   "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&per_page=100&price_change_percentage=7d,30d,1y&ids=hyperliquid,pump-fun,aave,sky,aerodrome-finance,uniswap,jupiter-exchange-solana,chainlink,lighter,pancakeswap-token,lido-dao,gmx,ether-fi,ethena,pendle,raydium,curve-dao-token,morpho,ondo-finance,cow-protocol,jito-governance-token,dydx-chain,compound-governance-token,ethereum,tron,solana,near,binancecoin,avalanche-2,pax-gold,tether-gold"
+   "bytes": 936278,
+   "url": "https://api.llama.fi/summary/fees/pancakeswap?dataType=dailyRevenue"
   },
   "vk_LIT.json": {
    "ok": true,
-   "bytes": 54641,
+   "bytes": 54788,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=LITUSDT&interval=1d&limit=1000"
   },
   "vk_LINK.json": {
    "ok": true,
-   "bytes": 138661,
+   "bytes": 138654,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=LINKUSDT&interval=1d&limit=1000"
-  },
-  "rev_CAKE.json": {
-   "ok": true,
-   "bytes": 930967,
-   "url": "https://api.llama.fi/summary/fees/pancakeswap?dataType=dailyRevenue"
-  },
-  "rev_LDO.json": {
-   "ok": true,
-   "bytes": 166251,
-   "url": "https://api.llama.fi/summary/fees/lido?dataType=dailyRevenue"
   },
   "vk_CAKE.json": {
    "ok": true,
-   "bytes": 146328,
+   "bytes": 146326,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=CAKEUSDT&interval=1d&limit=1000"
+  },
+  "rev_LDO.json": {
+   "ok": true,
+   "bytes": 166354,
+   "url": "https://api.llama.fi/summary/fees/lido?dataType=dailyRevenue"
   },
   "rev_GMX.json": {
    "ok": true,
-   "bytes": 246020,
+   "bytes": 246207,
    "url": "https://api.llama.fi/summary/fees/gmx?dataType=dailyRevenue"
+  },
+  "rev_ETHFI.json": {
+   "ok": true,
+   "bytes": 186073,
+   "url": "https://api.llama.fi/summary/fees/ether.fi?dataType=dailyRevenue"
+  },
+  "vk_SKY.json": {
+   "ok": true,
+   "bytes": 69845,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SKYUSDT&interval=1d&limit=1000"
   },
   "vk_LDO.json": {
    "ok": true,
-   "bytes": 143108,
+   "bytes": 143103,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=LDOUSDT&interval=1d&limit=1000"
   },
   "vk_GMX.json": {
    "ok": true,
-   "bytes": 148296,
+   "bytes": 148288,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=GMXUSDT&interval=1d&limit=1000"
   },
   "rev_ENA.json": {
    "ok": true,
-   "bytes": 75520,
+   "bytes": 75590,
    "url": "https://api.llama.fi/summary/fees/ethena?dataType=dailyRevenue"
   },
   "vk_ETHFI.json": {
    "ok": true,
-   "bytes": 155103,
+   "bytes": 155097,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHFIUSDT&interval=1d&limit=1000"
-  },
-  "vk_ENA.json": {
-   "ok": true,
-   "bytes": 152930,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ENAUSDT&interval=1d&limit=1000"
-  },
-  "rev_ETHFI.json": {
-   "ok": true,
-   "bytes": 185822,
-   "url": "https://api.llama.fi/summary/fees/ether.fi?dataType=dailyRevenue"
-  },
-  "vk_PENDLE.json": {
-   "ok": true,
-   "bytes": 147616,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=PENDLEUSDT&interval=1d&limit=1000"
-  },
-  "rev_CRV.json": {
-   "ok": true,
-   "bytes": 855404,
-   "url": "https://api.llama.fi/summary/fees/curve-finance?dataType=dailyRevenue"
-  },
-  "vk_CRV.json": {
-   "ok": true,
-   "bytes": 136677,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=CRVUSDT&interval=1d&limit=1000"
-  },
-  "rev_ONDO.json": {
-   "ok": true,
-   "bytes": 205887,
-   "url": "https://api.llama.fi/summary/fees/ondo-finance?dataType=dailyRevenue"
-  },
-  "vk_MORPHO.json": {
-   "ok": true,
-   "bytes": 115132,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=MORPHOUSDT&interval=1d&limit=1000"
-  },
-  "rev_PENDLE.json": {
-   "ok": true,
-   "bytes": 327258,
-   "url": "https://api.llama.fi/summary/fees/pendle?dataType=dailyRevenue"
-  },
-  "rev_AAVE.json": {
-   "ok": true,
-   "bytes": 760279,
-   "url": "https://api.llama.fi/summary/fees/aave?dataType=dailyRevenue"
-  },
-  "vk_ONDO.json": {
-   "ok": true,
-   "bytes": 156661,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ONDOUSDT&interval=1d&limit=1000"
-  },
-  "rev_UNI.json": {
-   "ok": true,
-   "bytes": 1282464,
-   "url": "https://api.llama.fi/summary/fees/uniswap?dataType=dailyRevenue"
-  },
-  "vk_COW.json": {
-   "ok": true,
-   "bytes": 113715,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=COWUSDT&interval=1d&limit=1000"
-  },
-  "rev_DYDX.json": {
-   "ok": true,
-   "bytes": 81507,
-   "url": "https://api.llama.fi/summary/fees/dydx?dataType=dailyRevenue"
-  },
-  "rev_COMP.json": {
-   "ok": true,
-   "bytes": 375587,
-   "url": "https://api.llama.fi/summary/fees/compound-finance?dataType=dailyRevenue"
-  },
-  "vk_DYDX.json": {
-   "ok": true,
-   "bytes": 134768,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=DYDXUSDT&interval=1d&limit=1000"
-  },
-  "rev_COW.json": {
-   "ok": true,
-   "bytes": 238946,
-   "url": "https://api.llama.fi/summary/fees/cowswap?dataType=dailyRevenue"
   },
   "rev_RAY.json": {
    "ok": true,
-   "bytes": 127706,
+   "bytes": 127815,
    "url": "https://api.llama.fi/summary/fees/raydium?dataType=dailyRevenue"
   },
-  "vk_COMP.json": {
+  "vk_ENA.json": {
    "ok": true,
-   "bytes": 131093,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=COMPUSDT&interval=1d&limit=1000"
+   "bytes": 153084,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ENAUSDT&interval=1d&limit=1000"
   },
-  "llama_holders.json": {
+  "vk_PENDLE.json": {
    "ok": true,
-   "bytes": 3099145,
-   "url": "https://api.llama.fi/overview/fees?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyHoldersRevenue"
+   "bytes": 147607,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=PENDLEUSDT&interval=1d&limit=1000"
   },
-  "vk_ETH.json": {
+  "rev_PENDLE.json": {
    "ok": true,
-   "bytes": 148482,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1d&limit=1000"
+   "bytes": 327654,
+   "url": "https://api.llama.fi/summary/fees/pendle?dataType=dailyRevenue"
+  },
+  "rev_CRV.json": {
+   "ok": true,
+   "bytes": 856205,
+   "url": "https://api.llama.fi/summary/fees/curve-finance?dataType=dailyRevenue"
   },
   "rev_MORPHO.json": {
    "ok": true,
-   "bytes": 477476,
+   "bytes": 478434,
    "url": "https://api.llama.fi/summary/fees/morpho?dataType=dailyRevenue"
+  },
+  "rev_ONDO.json": {
+   "ok": true,
+   "bytes": 206354,
+   "url": "https://api.llama.fi/summary/fees/ondo-finance?dataType=dailyRevenue"
+  },
+  "vk_CRV.json": {
+   "ok": true,
+   "bytes": 136695,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=CRVUSDT&interval=1d&limit=1000"
+  },
+  "vk_MORPHO.json": {
+   "ok": true,
+   "bytes": 115280,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=MORPHOUSDT&interval=1d&limit=1000"
   },
   "rev_JTO.json": {
    "ok": true,
-   "bytes": 162367,
+   "bytes": 162414,
    "url": "https://api.llama.fi/summary/fees/jito?dataType=dailyRevenue"
+  },
+  "rev_COW.json": {
+   "ok": true,
+   "bytes": 238664,
+   "url": "https://api.llama.fi/summary/fees/cowswap?dataType=dailyRevenue"
+  },
+  "vk_COW.json": {
+   "ok": true,
+   "bytes": 113858,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=COWUSDT&interval=1d&limit=1000"
+  },
+  "vk_ONDO.json": {
+   "ok": true,
+   "bytes": 156657,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ONDOUSDT&interval=1d&limit=1000"
+  },
+  "vk_JTO.json": {
+   "ok": true,
+   "bytes": 142158,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=JTOUSDT&interval=1d&limit=1000"
+  },
+  "rev_COMP.json": {
+   "ok": true,
+   "bytes": 375886,
+   "url": "https://api.llama.fi/summary/fees/compound-finance?dataType=dailyRevenue"
+  },
+  "rev_DYDX.json": {
+   "ok": true,
+   "bytes": 81564,
+   "url": "https://api.llama.fi/summary/fees/dydx?dataType=dailyRevenue"
+  },
+  "rev_ETH.json": {
+   "ok": true,
+   "bytes": 257748,
+   "url": "https://api.llama.fi/summary/fees/ethereum?dataType=dailyRevenue"
+  },
+  "vk_DYDX.json": {
+   "ok": true,
+   "bytes": 134782,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=DYDXUSDT&interval=1d&limit=1000"
+  },
+  "vk_COMP.json": {
+   "ok": true,
+   "bytes": 131088,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=COMPUSDT&interval=1d&limit=1000"
   },
   "rev_TRX.json": {
    "ok": true,
-   "bytes": 147920,
+   "bytes": 147976,
    "url": "https://api.llama.fi/summary/fees/tron?dataType=dailyRevenue"
   },
-  "rev_NEAR.json": {
+  "rev_SOL.json": {
    "ok": true,
-   "bytes": 124338,
-   "url": "https://api.llama.fi/summary/fees/near?dataType=dailyRevenue"
+   "bytes": 134287,
+   "url": "https://api.llama.fi/summary/fees/solana?dataType=dailyRevenue"
   },
   "vk_TRX.json": {
    "ok": true,
-   "bytes": 139059,
+   "bytes": 139055,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=TRXUSDT&interval=1d&limit=1000"
   },
-  "vk_SOL.json": {
+  "vk_ETH.json": {
    "ok": true,
-   "bytes": 148096,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SOLUSDT&interval=1d&limit=1000"
+   "bytes": 148481,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1d&limit=1000"
+  },
+  "rev_NEAR.json": {
+   "ok": true,
+   "bytes": 124395,
+   "url": "https://api.llama.fi/summary/fees/near?dataType=dailyRevenue"
   },
   "vk_NEAR.json": {
    "ok": true,
-   "bytes": 132390,
+   "bytes": 132388,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=NEARUSDT&interval=1d&limit=1000"
+  },
+  "rev_BNB.json": {
+   "ok": true,
+   "bytes": 123213,
+   "url": "https://api.llama.fi/summary/fees/bsc?dataType=dailyRevenue"
+  },
+  "vk_SOL.json": {
+   "ok": true,
+   "bytes": 148100,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SOLUSDT&interval=1d&limit=1000"
+  },
+  "rev_AVAX.json": {
+   "ok": true,
+   "bytes": 100638,
+   "url": "https://api.llama.fi/summary/fees/avalanche?dataType=dailyRevenue"
   },
   "vk_BNB.json": {
    "ok": true,
-   "bytes": 141896,
+   "bytes": 141894,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BNBUSDT&interval=1d&limit=1000"
   },
-  "tk_ANTUSDT.json": {
+  "tk_MSTRUSDT.json": {
    "ok": true,
-   "bytes": 6031,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ANTUSDT&interval=1d&limit=500"
-  },
-  "tf_ANTUSDT.json": {
-   "ok": true,
-   "bytes": 11196,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ANTUSDT&limit=90"
+   "bytes": 48257,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=MSTRUSDT&interval=1d&limit=500"
   },
   "vk_AVAX.json": {
    "ok": true,
-   "bytes": 134126,
+   "bytes": 134119,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=AVAXUSDT&interval=1d&limit=1000"
+  },
+  "tf_MSTRUSDT.json": {
+   "ok": true,
+   "bytes": 11166,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=MSTRUSDT&limit=90"
   },
   "tk_SOXLUSDT.json": {
    "ok": true,
-   "bytes": 34902,
+   "bytes": 35048,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SOXLUSDT&interval=1d&limit=500"
   },
   "tf_SOXLUSDT.json": {
@@ -1397,9 +1401,29 @@
    "bytes": 11165,
    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SOXLUSDT&limit=90"
   },
+  "tk_ANTUSDT.json": {
+   "ok": true,
+   "bytes": 6181,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ANTUSDT&interval=1d&limit=500"
+  },
+  "tf_ANTUSDT.json": {
+   "ok": true,
+   "bytes": 11197,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ANTUSDT&limit=90"
+  },
+  "tf_NVDAUSDT.json": {
+   "ok": true,
+   "bytes": 11252,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=NVDAUSDT&limit=90"
+  },
+  "tk_NVDAUSDT.json": {
+   "ok": true,
+   "bytes": 41709,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=NVDAUSDT&interval=1d&limit=500"
+  },
   "tk_XAUUSDT.json": {
    "ok": true,
-   "bytes": 54066,
+   "bytes": 54204,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=XAUUSDT&interval=1d&limit=500"
   },
   "tf_XAUUSDT.json": {
@@ -1407,469 +1431,74 @@
    "bytes": 11251,
    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=XAUUSDT&limit=90"
   },
-  "vk_JTO.json": {
+  "tk_SNDKUSDT.json": {
    "ok": true,
-   "bytes": 142163,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=JTOUSDT&interval=1d&limit=1000"
+   "bytes": 41222,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SNDKUSDT&interval=1d&limit=500"
+  },
+  "tk_MUUSDT.json": {
+   "ok": true,
+   "bytes": 40415,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=MUUSDT&interval=1d&limit=500"
   },
   "tf_SNDKUSDT.json": {
    "ok": true,
    "bytes": 11172,
    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SNDKUSDT&limit=90"
   },
-  "tk_NVDAUSDT.json": {
+  "tk_SKHYNIXUSDT.json": {
    "ok": true,
-   "bytes": 41559,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=NVDAUSDT&interval=1d&limit=500"
+   "bytes": 32571,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SKHYNIXUSDT&interval=1d&limit=500"
   },
   "tf_MUUSDT.json": {
    "ok": true,
    "bytes": 11071,
    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=MUUSDT&limit=90"
   },
-  "rev_SOL.json": {
+  "tf_SKHYNIXUSDT.json": {
    "ok": true,
-   "bytes": 134230,
-   "url": "https://api.llama.fi/summary/fees/solana?dataType=dailyRevenue"
-  },
-  "tk_SOXSUSDT.json": {
-   "ok": true,
-   "bytes": 24530,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SOXSUSDT&interval=1d&limit=500"
-  },
-  "rev_ETH.json": {
-   "ok": true,
-   "bytes": 257683,
-   "url": "https://api.llama.fi/summary/fees/ethereum?dataType=dailyRevenue"
-  },
-  "rev_BNB.json": {
-   "ok": true,
-   "bytes": 123149,
-   "url": "https://api.llama.fi/summary/fees/bsc?dataType=dailyRevenue"
-  },
-  "tf_SOXSUSDT.json": {
-   "ok": true,
-   "bytes": 11185,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SOXSUSDT&limit=90"
-  },
-  "tf_MSTRUSDT.json": {
-   "ok": true,
-   "bytes": 11165,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=MSTRUSDT&limit=90"
-  },
-  "tk_XAGUSDT.json": {
-   "ok": true,
-   "bytes": 52776,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=XAGUSDT&interval=1d&limit=500"
+   "bytes": 11525,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SKHYNIXUSDT&limit=90"
   },
   "tf_XAGUSDT.json": {
    "ok": true,
    "bytes": 11071,
    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=XAGUSDT&limit=90"
   },
-  "tk_KORUUSDT.json": {
+  "tk_XAGUSDT.json": {
    "ok": true,
-   "bytes": 28390,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=KORUUSDT&interval=1d&limit=500"
+   "bytes": 52918,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=XAGUSDT&interval=1d&limit=500"
   },
   "tf_KORUUSDT.json": {
    "ok": true,
    "bytes": 11083,
    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=KORUUSDT&limit=90"
   },
+  "tk_SOXSUSDT.json": {
+   "ok": true,
+   "bytes": 24676,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SOXSUSDT&interval=1d&limit=500"
+  },
   "tk_QQQUSDT.json": {
    "ok": true,
-   "bytes": 39544,
+   "bytes": 39688,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=QQQUSDT&interval=1d&limit=500"
+  },
+  "tf_SOXSUSDT.json": {
+   "ok": true,
+   "bytes": 11183,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SOXSUSDT&limit=90"
   },
   "tf_QQQUSDT.json": {
    "ok": true,
    "bytes": 11162,
    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=QQQUSDT&limit=90"
   },
-  "tk_SPCXUSDT.json": {
-   "ok": true,
-   "bytes": 33864,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SPCXUSDT&interval=1d&limit=500"
-  },
-  "tf_SPCXUSDT.json": {
-   "ok": true,
-   "bytes": 11260,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SPCXUSDT&limit=90"
-  },
-  "rev_AVAX.json": {
-   "ok": true,
-   "bytes": 100568,
-   "url": "https://api.llama.fi/summary/fees/avalanche?dataType=dailyRevenue"
-  },
-  "tk_SKHYNIXUSDT.json": {
-   "ok": true,
-   "bytes": 32425,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SKHYNIXUSDT&interval=1d&limit=500"
-  },
-  "tk_SNDKUSDT.json": {
-   "ok": true,
-   "bytes": 41077,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SNDKUSDT&interval=1d&limit=500"
-  },
-  "tf_SKHYNIXUSDT.json": {
-   "ok": true,
-   "bytes": 11528,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SKHYNIXUSDT&limit=90"
-  },
-  "tf_BZUSDT.json": {
-   "ok": true,
-   "bytes": 10993,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BZUSDT&limit=90"
-  },
-  "tk_BZUSDT.json": {
-   "ok": true,
-   "bytes": 40570,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BZUSDT&interval=1d&limit=500"
-  },
-  "tk_CLUSDT.json": {
-   "ok": true,
-   "bytes": 40754,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=CLUSDT&interval=1d&limit=500"
-  },
-  "tf_NVDAUSDT.json": {
-   "ok": true,
-   "bytes": 11252,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=NVDAUSDT&limit=90"
-  },
-  "tf_CLUSDT.json": {
-   "ok": true,
-   "bytes": 10990,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=CLUSDT&limit=90"
-  },
-  "tk_SNXXUSDT.json": {
-   "ok": true,
-   "bytes": 25488,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SNXXUSDT&interval=1d&limit=500"
-  },
-  "tk_MUUSDT.json": {
-   "ok": true,
-   "bytes": 40270,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=MUUSDT&interval=1d&limit=500"
-  },
-  "tk_GOOGLUSDT.json": {
-   "ok": true,
-   "bytes": 40863,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=GOOGLUSDT&interval=1d&limit=500"
-  },
-  "tf_SNXXUSDT.json": {
-   "ok": true,
-   "bytes": 11130,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SNXXUSDT&limit=90"
-  },
-  "tk_SPYUSDT.json": {
-   "ok": true,
-   "bytes": 38974,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SPYUSDT&interval=1d&limit=500"
-  },
-  "tf_GOOGLUSDT.json": {
-   "ok": true,
-   "bytes": 11342,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=GOOGLUSDT&limit=90"
-  },
-  "tf_SPYUSDT.json": {
-   "ok": true,
-   "bytes": 11162,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SPYUSDT&limit=90"
-  },
-  "tk_SKHYUSDT.json": {
-   "ok": true,
-   "bytes": 26004,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SKHYUSDT&interval=1d&limit=500"
-  },
-  "tf_SKHYUSDT.json": {
-   "ok": true,
-   "bytes": 11254,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SKHYUSDT&limit=90"
-  },
-  "tf_CRCLUSDT.json": {
-   "ok": true,
-   "bytes": 11163,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=CRCLUSDT&limit=90"
-  },
-  "tf_EWYUSDT.json": {
-   "ok": true,
-   "bytes": 11170,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=EWYUSDT&limit=90"
-  },
-  "tk_CRCLUSDT.json": {
-   "ok": true,
-   "bytes": 47585,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=CRCLUSDT&interval=1d&limit=500"
-  },
-  "tk_SAMSUNGUSDT.json": {
-   "ok": true,
-   "bytes": 31252,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SAMSUNGUSDT&interval=1d&limit=500"
-  },
-  "tk_EWYUSDT.json": {
-   "ok": true,
-   "bytes": 42843,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=EWYUSDT&interval=1d&limit=500"
-  },
-  "tf_SAMSUNGUSDT.json": {
-   "ok": true,
-   "bytes": 11527,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SAMSUNGUSDT&limit=90"
-  },
-  "tk_GPROUSDT.json": {
-   "ok": true,
-   "bytes": 15790,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=GPROUSDT&interval=1d&limit=500"
-  },
-  "tf_GPROUSDT.json": {
-   "ok": true,
-   "bytes": 11084,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=GPROUSDT&limit=90"
-  },
-  "tf_TQQQUSDT.json": {
-   "ok": true,
-   "bytes": 11168,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=TQQQUSDT&limit=90"
-  },
-  "tk_TQQQUSDT.json": {
-   "ok": true,
-   "bytes": 26371,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=TQQQUSDT&interval=1d&limit=500"
-  },
-  "tk_INTCUSDT.json": {
-   "ok": true,
-   "bytes": 48499,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=INTCUSDT&interval=1d&limit=500"
-  },
-  "tf_INTCUSDT.json": {
-   "ok": true,
-   "bytes": 11162,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=INTCUSDT&limit=90"
-  },
-  "tk_MSTRUSDT.json": {
-   "ok": true,
-   "bytes": 48109,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=MSTRUSDT&interval=1d&limit=500"
-  },
-  "tk_USARUSDT.json": {
-   "ok": true,
-   "bytes": 33088,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=USARUSDT&interval=1d&limit=500"
-  },
-  "tf_USARUSDT.json": {
-   "ok": true,
-   "bytes": 11072,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=USARUSDT&limit=90"
-  },
-  "tk_AMDUSDT.json": {
-   "ok": true,
-   "bytes": 34825,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=AMDUSDT&interval=1d&limit=500"
-  },
-  "tf_AMDUSDT.json": {
-   "ok": true,
-   "bytes": 11162,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=AMDUSDT&limit=90"
-  },
-  "tk_NATGASUSDT.json": {
-   "ok": true,
-   "bytes": 37608,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=NATGASUSDT&interval=1d&limit=500"
-  },
-  "tk_TSLAUSDT.json": {
-   "ok": true,
-   "bytes": 49639,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=TSLAUSDT&interval=1d&limit=500"
-  },
-  "tf_NATGASUSDT.json": {
-   "ok": true,
-   "bytes": 11262,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=NATGASUSDT&limit=90"
-  },
-  "tk_NBISUSDT.json": {
-   "ok": true,
-   "bytes": 31969,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=NBISUSDT&interval=1d&limit=500"
-  },
-  "tf_NBISUSDT.json": {
-   "ok": true,
-   "bytes": 11185,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=NBISUSDT&limit=90"
-  },
-  "tk_METAUSDT.json": {
-   "ok": true,
-   "bytes": 40332,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=METAUSDT&interval=1d&limit=500"
-  },
-  "tf_METAUSDT.json": {
-   "ok": true,
-   "bytes": 11253,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=METAUSDT&limit=90"
-  },
-  "tk_DRAMUSDT.json": {
-   "ok": true,
-   "bytes": 32943,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=DRAMUSDT&interval=1d&limit=500"
-  },
-  "tf_DRAMUSDT.json": {
-   "ok": true,
-   "bytes": 11163,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=DRAMUSDT&limit=90"
-  },
-  "tk_MRVLUSDT.json": {
-   "ok": true,
-   "bytes": 33818,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=MRVLUSDT&interval=1d&limit=500"
-  },
-  "tf_MRVLUSDT.json": {
-   "ok": true,
-   "bytes": 11251,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=MRVLUSDT&limit=90"
-  },
-  "tk_MUUUSDT.json": {
-   "ok": true,
-   "bytes": 24138,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=MUUUSDT&interval=1d&limit=500"
-  },
-  "tk_BMNRUSDT.json": {
-   "ok": true,
-   "bytes": 28670,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BMNRUSDT&interval=1d&limit=500"
-  },
-  "tf_MUUUSDT.json": {
-   "ok": true,
-   "bytes": 11071,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=MUUUSDT&limit=90"
-  },
-  "tk_UNITREEUSDT.json": {
-   "ok": true,
-   "bytes": 18871,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=UNITREEUSDT&interval=1d&limit=500"
-  },
-  "tf_BMNRUSDT.json": {
-   "ok": true,
-   "bytes": 11164,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BMNRUSDT&limit=90"
-  },
-  "tf_UNITREEUSDT.json": {
-   "ok": true,
-   "bytes": 11533,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=UNITREEUSDT&limit=90"
-  },
-  "tk_IRENUSDT.json": {
-   "ok": true,
-   "bytes": 29533,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=IRENUSDT&interval=1d&limit=500"
-  },
-  "tf_CRWVUSDT.json": {
-   "ok": true,
-   "bytes": 11162,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=CRWVUSDT&limit=90"
-  },
-  "tk_CRWVUSDT.json": {
-   "ok": true,
-   "bytes": 32086,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=CRWVUSDT&interval=1d&limit=500"
-  },
-  "tk_HOODUSDT.json": {
-   "ok": true,
-   "bytes": 47606,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=HOODUSDT&interval=1d&limit=500"
-  },
-  "tf_HOODUSDT.json": {
-   "ok": true,
-   "bytes": 11163,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=HOODUSDT&limit=90"
-  },
-  "tk_AAPLUSDT.json": {
-   "ok": true,
-   "bytes": 38898,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=AAPLUSDT&interval=1d&limit=500"
-  },
-  "tf_AAPLUSDT.json": {
-   "ok": true,
-   "bytes": 11251,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=AAPLUSDT&limit=90"
-  },
-  "tk_ZHONGJIUSDT.json": {
-   "ok": true,
-   "bytes": 19485,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ZHONGJIUSDT&interval=1d&limit=500"
-  },
-  "tf_ZHONGJIUSDT.json": {
-   "ok": true,
-   "bytes": 11440,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ZHONGJIUSDT&limit=90"
-  },
-  "tk_CBRSUSDT.json": {
-   "ok": true,
-   "bytes": 32831,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=CBRSUSDT&interval=1d&limit=500"
-  },
-  "tf_CBRSUSDT.json": {
-   "ok": true,
-   "bytes": 11229,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=CBRSUSDT&limit=90"
-  },
-  "tk_MSTUUSDT.json": {
-   "ok": true,
-   "bytes": 10737,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=MSTUUSDT&interval=1d&limit=500"
-  },
-  "tf_MSTUUSDT.json": {
-   "ok": true,
-   "bytes": 11094,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=MSTUUSDT&limit=90"
-  },
-  "tk_SQQQUSDT.json": {
-   "ok": true,
-   "bytes": 26032,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SQQQUSDT&interval=1d&limit=500"
-  },
-  "tf_SQQQUSDT.json": {
-   "ok": true,
-   "bytes": 11177,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SQQQUSDT&limit=90"
-  },
-  "tf_TSLAUSDT.json": {
-   "ok": true,
-   "bytes": 11251,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=TSLAUSDT&limit=90"
-  },
-  "tk_MINIMAXUSDT.json": {
-   "ok": true,
-   "bytes": 23567,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=MINIMAXUSDT&interval=1d&limit=500"
-  },
-  "tf_MINIMAXUSDT.json": {
-   "ok": true,
-   "bytes": 11439,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=MINIMAXUSDT&limit=90"
-  },
-  "tk_AVGOUSDT.json": {
-   "ok": true,
-   "bytes": 36614,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=AVGOUSDT&interval=1d&limit=500"
-  },
-  "tf_AVGOUSDT.json": {
-   "ok": true,
-   "bytes": 11253,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=AVGOUSDT&limit=90"
-  },
-  "tk_ANUUUSDT.json": {
-   "ok": true,
-   "bytes": 2569,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ANUUUSDT&interval=1d&limit=500"
-  },
-  "tf_ANUUUSDT.json": {
-   "ok": true,
-   "bytes": 6733,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ANUUUSDT&limit=90"
-  },
   "tk_COINUSDT.json": {
    "ok": true,
-   "bytes": 47490,
+   "bytes": 47635,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=COINUSDT&interval=1d&limit=500"
   },
   "tf_COINUSDT.json": {
@@ -1877,119 +1506,419 @@
    "bytes": 11198,
    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=COINUSDT&limit=90"
   },
-  "tk_ORCLUSDT.json": {
+  "tk_CRCLUSDT.json": {
    "ok": true,
-   "bytes": 33264,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ORCLUSDT&interval=1d&limit=500"
+   "bytes": 47730,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=CRCLUSDT&interval=1d&limit=500"
+  },
+  "tf_CRCLUSDT.json": {
+   "ok": true,
+   "bytes": 11164,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=CRCLUSDT&limit=90"
+  },
+  "tk_SPCXUSDT.json": {
+   "ok": true,
+   "bytes": 34013,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SPCXUSDT&interval=1d&limit=500"
+  },
+  "tf_SPCXUSDT.json": {
+   "ok": true,
+   "bytes": 11259,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SPCXUSDT&limit=90"
+  },
+  "tk_SAMSUNGUSDT.json": {
+   "ok": true,
+   "bytes": 31399,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SAMSUNGUSDT&interval=1d&limit=500"
+  },
+  "rev_LIT.json": {
+   "ok": true,
+   "bytes": 65060,
+   "url": "https://api.llama.fi/summary/fees/lighter?dataType=dailyRevenue"
+  },
+  "tk_SPYUSDT.json": {
+   "ok": true,
+   "bytes": 39122,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SPYUSDT&interval=1d&limit=500"
+  },
+  "tf_SAMSUNGUSDT.json": {
+   "ok": true,
+   "bytes": 11525,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SAMSUNGUSDT&limit=90"
+  },
+  "tk_CLUSDT.json": {
+   "ok": true,
+   "bytes": 40897,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=CLUSDT&interval=1d&limit=500"
+  },
+  "tf_SPYUSDT.json": {
+   "ok": true,
+   "bytes": 11162,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SPYUSDT&limit=90"
+  },
+  "tk_GOOGLUSDT.json": {
+   "ok": true,
+   "bytes": 41009,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=GOOGLUSDT&interval=1d&limit=500"
+  },
+  "tf_CLUSDT.json": {
+   "ok": true,
+   "bytes": 10985,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=CLUSDT&limit=90"
+  },
+  "tk_TSLAUSDT.json": {
+   "ok": true,
+   "bytes": 49786,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=TSLAUSDT&interval=1d&limit=500"
+  },
+  "tf_GOOGLUSDT.json": {
+   "ok": true,
+   "bytes": 11342,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=GOOGLUSDT&limit=90"
+  },
+  "tf_TSLAUSDT.json": {
+   "ok": true,
+   "bytes": 11251,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=TSLAUSDT&limit=90"
+  },
+  "rev_AERO.json": {
+   "ok": true,
+   "bytes": 539489,
+   "url": "https://api.llama.fi/summary/fees/aerodrome?dataType=dailyRevenue"
+  },
+  "tf_BZUSDT.json": {
+   "ok": true,
+   "bytes": 10988,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BZUSDT&limit=90"
+  },
+  "tk_BZUSDT.json": {
+   "ok": true,
+   "bytes": 40714,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BZUSDT&interval=1d&limit=500"
+  },
+  "tk_TQQQUSDT.json": {
+   "ok": true,
+   "bytes": 26514,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=TQQQUSDT&interval=1d&limit=500"
+  },
+  "tf_TQQQUSDT.json": {
+   "ok": true,
+   "bytes": 11168,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=TQQQUSDT&limit=90"
+  },
+  "tk_SNXXUSDT.json": {
+   "ok": true,
+   "bytes": 25631,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SNXXUSDT&interval=1d&limit=500"
+  },
+  "tf_SNXXUSDT.json": {
+   "ok": true,
+   "bytes": 11132,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SNXXUSDT&limit=90"
+  },
+  "tk_SKHYUSDT.json": {
+   "ok": true,
+   "bytes": 26151,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SKHYUSDT&interval=1d&limit=500"
+  },
+  "tf_SKHYUSDT.json": {
+   "ok": true,
+   "bytes": 11254,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SKHYUSDT&limit=90"
+  },
+  "tf_EWYUSDT.json": {
+   "ok": true,
+   "bytes": 11170,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=EWYUSDT&limit=90"
+  },
+  "tk_EWYUSDT.json": {
+   "ok": true,
+   "bytes": 42989,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=EWYUSDT&interval=1d&limit=500"
+  },
+  "tk_METAUSDT.json": {
+   "ok": true,
+   "bytes": 40476,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=METAUSDT&interval=1d&limit=500"
+  },
+  "tk_KORUUSDT.json": {
+   "ok": true,
+   "bytes": 28532,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=KORUUSDT&interval=1d&limit=500"
+  },
+  "tf_METAUSDT.json": {
+   "ok": true,
+   "bytes": 11253,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=METAUSDT&limit=90"
+  },
+  "tk_MINIMAXUSDT.json": {
+   "ok": true,
+   "bytes": 23705,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=MINIMAXUSDT&interval=1d&limit=500"
+  },
+  "tf_MINIMAXUSDT.json": {
+   "ok": true,
+   "bytes": 11438,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=MINIMAXUSDT&limit=90"
+  },
+  "tf_AMDUSDT.json": {
+   "ok": true,
+   "bytes": 11162,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=AMDUSDT&limit=90"
+  },
+  "tk_AMDUSDT.json": {
+   "ok": true,
+   "bytes": 34970,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=AMDUSDT&interval=1d&limit=500"
+  },
+  "tf_MSTUUSDT.json": {
+   "ok": true,
+   "bytes": 11095,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=MSTUUSDT&limit=90"
+  },
+  "tk_MSTUUSDT.json": {
+   "ok": true,
+   "bytes": 10880,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=MSTUUSDT&interval=1d&limit=500"
+  },
+  "tk_BMNRUSDT.json": {
+   "ok": true,
+   "bytes": 28813,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BMNRUSDT&interval=1d&limit=500"
+  },
+  "tk_HOODUSDT.json": {
+   "ok": true,
+   "bytes": 47749,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=HOODUSDT&interval=1d&limit=500"
+  },
+  "tf_BMNRUSDT.json": {
+   "ok": true,
+   "bytes": 11165,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BMNRUSDT&limit=90"
+  },
+  "tk_NATGASUSDT.json": {
+   "ok": true,
+   "bytes": 37742,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=NATGASUSDT&interval=1d&limit=500"
+  },
+  "tf_NATGASUSDT.json": {
+   "ok": true,
+   "bytes": 11257,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=NATGASUSDT&limit=90"
+  },
+  "tf_HOODUSDT.json": {
+   "ok": true,
+   "bytes": 11163,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=HOODUSDT&limit=90"
+  },
+  "tk_USARUSDT.json": {
+   "ok": true,
+   "bytes": 33226,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=USARUSDT&interval=1d&limit=500"
+  },
+  "tf_USARUSDT.json": {
+   "ok": true,
+   "bytes": 11072,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=USARUSDT&limit=90"
+  },
+  "tk_DRAMUSDT.json": {
+   "ok": true,
+   "bytes": 33085,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=DRAMUSDT&interval=1d&limit=500"
+  },
+  "tf_DRAMUSDT.json": {
+   "ok": true,
+   "bytes": 11163,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=DRAMUSDT&limit=90"
+  },
+  "tk_INTCUSDT.json": {
+   "ok": true,
+   "bytes": 48640,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=INTCUSDT&interval=1d&limit=500"
+  },
+  "tk_MUUUSDT.json": {
+   "ok": true,
+   "bytes": 24277,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=MUUUSDT&interval=1d&limit=500"
+  },
+  "tf_INTCUSDT.json": {
+   "ok": true,
+   "bytes": 11162,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=INTCUSDT&limit=90"
+  },
+  "tf_MUUUSDT.json": {
+   "ok": true,
+   "bytes": 11073,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=MUUUSDT&limit=90"
+  },
+  "rev_SKY.json": {
+   "ok": true,
+   "bytes": 190859,
+   "url": "https://api.llama.fi/summary/fees/sky?dataType=dailyRevenue"
+  },
+  "tk_AMZNUSDT.json": {
+   "ok": true,
+   "bytes": 46901,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=AMZNUSDT&interval=1d&limit=500"
+  },
+  "tk_ZHONGJIUSDT.json": {
+   "ok": true,
+   "bytes": 19622,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ZHONGJIUSDT&interval=1d&limit=500"
+  },
+  "tf_AMZNUSDT.json": {
+   "ok": true,
+   "bytes": 11252,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=AMZNUSDT&limit=90"
+  },
+  "tf_ZHONGJIUSDT.json": {
+   "ok": true,
+   "bytes": 11439,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ZHONGJIUSDT&limit=90"
+  },
+  "tk_AAPLUSDT.json": {
+   "ok": true,
+   "bytes": 39041,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=AAPLUSDT&interval=1d&limit=500"
+  },
+  "tf_NBISUSDT.json": {
+   "ok": true,
+   "bytes": 11185,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=NBISUSDT&limit=90"
+  },
+  "tf_AAPLUSDT.json": {
+   "ok": true,
+   "bytes": 11251,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=AAPLUSDT&limit=90"
+  },
+  "tk_NBISUSDT.json": {
+   "ok": true,
+   "bytes": 32108,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=NBISUSDT&interval=1d&limit=500"
+  },
+  "tk_MRVLUSDT.json": {
+   "ok": true,
+   "bytes": 33960,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=MRVLUSDT&interval=1d&limit=500"
+  },
+  "tk_SQQQUSDT.json": {
+   "ok": true,
+   "bytes": 26174,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SQQQUSDT&interval=1d&limit=500"
+  },
+  "tf_MRVLUSDT.json": {
+   "ok": true,
+   "bytes": 11251,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=MRVLUSDT&limit=90"
+  },
+  "tf_SQQQUSDT.json": {
+   "ok": true,
+   "bytes": 11175,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SQQQUSDT&limit=90"
+  },
+  "tk_UNITREEUSDT.json": {
+   "ok": true,
+   "bytes": 19012,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=UNITREEUSDT&interval=1d&limit=500"
+  },
+  "tf_UNITREEUSDT.json": {
+   "ok": true,
+   "bytes": 11531,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=UNITREEUSDT&limit=90"
+  },
+  "tf_ZHIPUUSDT.json": {
+   "ok": true,
+   "bytes": 11259,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ZHIPUUSDT&limit=90"
+  },
+  "tk_ZHIPUUSDT.json": {
+   "ok": true,
+   "bytes": 23944,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ZHIPUUSDT&interval=1d&limit=500"
+  },
+  "tk_CRWVUSDT.json": {
+   "ok": true,
+   "bytes": 32225,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=CRWVUSDT&interval=1d&limit=500"
+  },
+  "tf_CRWVUSDT.json": {
+   "ok": true,
+   "bytes": 11162,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=CRWVUSDT&limit=90"
   },
   "tk_NVDUSDT.json": {
    "ok": true,
-   "bytes": 2501,
+   "bytes": 2637,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=NVDUSDT&interval=1d&limit=500"
   },
-  "tf_LITEUSDT.json": {
+  "tk_AVGOUSDT.json": {
    "ok": true,
-   "bytes": 11252,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=LITEUSDT&limit=90"
+   "bytes": 36755,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=AVGOUSDT&interval=1d&limit=500"
+  },
+  "tf_NVDUSDT.json": {
+   "ok": true,
+   "bytes": 6868,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=NVDUSDT&limit=90"
+  },
+  "tf_AVGOUSDT.json": {
+   "ok": true,
+   "bytes": 11253,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=AVGOUSDT&limit=90"
+  },
+  "tk_NVDLUSDT.json": {
+   "ok": true,
+   "bytes": 16321,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=NVDLUSDT&interval=1d&limit=500"
+  },
+  "tk_GPROUSDT.json": {
+   "ok": true,
+   "bytes": 15927,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=GPROUSDT&interval=1d&limit=500"
+  },
+  "tf_GPROUSDT.json": {
+   "ok": true,
+   "bytes": 11083,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=GPROUSDT&limit=90"
+  },
+  "tf_NVDLUSDT.json": {
+   "ok": true,
+   "bytes": 11144,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=NVDLUSDT&limit=90"
+  },
+  "tk_LITEUSDT.json": {
+   "ok": true,
+   "bytes": 33419,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=LITEUSDT&interval=1d&limit=500"
+  },
+  "tk_COHRUSDT.json": {
+   "ok": true,
+   "bytes": 31392,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=COHRUSDT&interval=1d&limit=500"
   },
   "tf_ORCLUSDT.json": {
    "ok": true,
    "bytes": 11222,
    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ORCLUSDT&limit=90"
   },
-  "tk_LITEUSDT.json": {
-   "ok": true,
-   "bytes": 33279,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=LITEUSDT&interval=1d&limit=500"
-  },
-  "tk_BEUSDT.json": {
-   "ok": true,
-   "bytes": 31559,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BEUSDT&interval=1d&limit=500"
-  },
-  "tf_NVDUSDT.json": {
-   "ok": true,
-   "bytes": 6624,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=NVDUSDT&limit=90"
-  },
-  "tf_BEUSDT.json": {
-   "ok": true,
-   "bytes": 11071,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BEUSDT&limit=90"
-  },
-  "tf_MSFTUSDT.json": {
-   "ok": true,
-   "bytes": 11252,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=MSFTUSDT&limit=90"
-  },
-  "tk_MSFTUSDT.json": {
-   "ok": true,
-   "bytes": 36595,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=MSFTUSDT&interval=1d&limit=500"
-  },
-  "tf_CYPHUSDT.json": {
-   "ok": true,
-   "bytes": 11129,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=CYPHUSDT&limit=90"
-  },
-  "tk_CYPHUSDT.json": {
-   "ok": true,
-   "bytes": 13810,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=CYPHUSDT&interval=1d&limit=500"
-  },
-  "tk_AAOIUSDT.json": {
-   "ok": true,
-   "bytes": 29667,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=AAOIUSDT&interval=1d&limit=500"
-  },
-  "tf_AAOIUSDT.json": {
-   "ok": true,
-   "bytes": 11162,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=AAOIUSDT&limit=90"
-  },
-  "tk_ANDDUSDT.json": {
-   "ok": true,
-   "bytes": 2511,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ANDDUSDT&interval=1d&limit=500"
-  },
-  "tf_ANDDUSDT.json": {
-   "ok": true,
-   "bytes": 6644,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ANDDUSDT&limit=90"
-  },
-  "tf_PLTRUSDT.json": {
-   "ok": true,
-   "bytes": 11251,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=PLTRUSDT&limit=90"
-  },
-  "tk_AXTIUSDT.json": {
-   "ok": true,
-   "bytes": 29065,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=AXTIUSDT&interval=1d&limit=500"
-  },
-  "tf_AXTIUSDT.json": {
-   "ok": true,
-   "bytes": 11163,
-   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=AXTIUSDT&limit=90"
-  },
   "tf_COHRUSDT.json": {
    "ok": true,
    "bytes": 11251,
    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=COHRUSDT&limit=90"
   },
-  "tk_COHRUSDT.json": {
+  "tk_ORCLUSDT.json": {
    "ok": true,
-   "bytes": 31248,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=COHRUSDT&interval=1d&limit=500"
+   "bytes": 33408,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ORCLUSDT&interval=1d&limit=500"
   },
-  "tk_PLTRUSDT.json": {
+  "tf_LITEUSDT.json": {
    "ok": true,
-   "bytes": 46962,
-   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=PLTRUSDT&interval=1d&limit=500"
+   "bytes": 11252,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=LITEUSDT&limit=90"
   },
   "tk_OPENAIUSDT.json": {
    "ok": true,
-   "bytes": 31692,
+   "bytes": 31838,
    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=OPENAIUSDT&interval=1d&limit=500"
   },
   "tf_OPENAIUSDT.json": {
@@ -1997,19 +1926,84 @@
    "bytes": 11521,
    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=OPENAIUSDT&limit=90"
   },
-  "cg_stock.json": {
+  "tk_PLTRUSDT.json": {
    "ok": true,
-   "bytes": 92314,
-   "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=tokenized-stock&order=market_cap_desc&per_page=100&price_change_percentage=7d,30d"
+   "bytes": 47105,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=PLTRUSDT&interval=1d&limit=500"
+  },
+  "tf_XPTUSDT.json": {
+   "ok": true,
+   "bytes": 11254,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=XPTUSDT&limit=90"
   },
   "tf_IRENUSDT.json": {
    "ok": true,
    "bytes": 11162,
    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=IRENUSDT&limit=90"
   },
+  "tf_BEUSDT.json": {
+   "ok": true,
+   "bytes": 11071,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BEUSDT&limit=90"
+  },
+  "tk_IRENUSDT.json": {
+   "ok": true,
+   "bytes": 29675,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=IRENUSDT&interval=1d&limit=500"
+  },
+  "tk_XPTUSDT.json": {
+   "ok": true,
+   "bytes": 48391,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=XPTUSDT&interval=1d&limit=500"
+  },
+  "tk_BEUSDT.json": {
+   "ok": true,
+   "bytes": 31703,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BEUSDT&interval=1d&limit=500"
+  },
+  "tf_PLTRUSDT.json": {
+   "ok": true,
+   "bytes": 11251,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=PLTRUSDT&limit=90"
+  },
+  "tk_TSMUSDT.json": {
+   "ok": true,
+   "bytes": 38644,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=TSMUSDT&interval=1d&limit=500"
+  },
+  "tf_TSMUSDT.json": {
+   "ok": true,
+   "bytes": 11162,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=TSMUSDT&limit=90"
+  },
+  "tk_ANUUUSDT.json": {
+   "ok": true,
+   "bytes": 2707,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ANUUUSDT&interval=1d&limit=500"
+  },
+  "tf_ANUUUSDT.json": {
+   "ok": true,
+   "bytes": 6981,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ANUUUSDT&limit=90"
+  },
+  "tf_CXMTUSDT.json": {
+   "ok": true,
+   "bytes": 11085,
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=CXMTUSDT&limit=90"
+  },
+  "tk_CXMTUSDT.json": {
+   "ok": true,
+   "bytes": 18561,
+   "url": "https://fapi.binance.com/fapi/v1/klines?symbol=CXMTUSDT&interval=1d&limit=500"
+  },
+  "cg_stock.json": {
+   "ok": true,
+   "bytes": 92824,
+   "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=tokenized-stock&order=market_cap_desc&per_page=100&price_change_percentage=7d,30d"
+  },
   "spot_pair.json": {
    "ok": true,
-   "rows": 2915,
+   "rows": 2916,
    "url": "https://api.exchange.coinbase.com"
   },
   "vk_RAY.json": {
@@ -2020,7 +2014,7 @@
   },
   "cg_rwa.json": {
    "ok": true,
-   "bytes": 56369,
+   "bytes": 56596,
    "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=real-world-assets-rwa&order=market_cap_desc&per_page=60&price_change_percentage=7d,30d,1y"
   },
   "sup_SKY.json": {
@@ -2030,22 +2024,22 @@
   },
   "sup_PUMP.json": {
    "ok": true,
-   "bytes": 38911,
+   "bytes": 38914,
    "url": "https://api.coingecko.com/api/v3/coins/pump-fun/market_chart?vs_currency=usd&days=365&interval=daily"
   },
   "sup_HYPE.json": {
    "ok": true,
-   "bytes": 37721,
+   "bytes": 37722,
    "url": "https://api.coingecko.com/api/v3/coins/hyperliquid/market_chart?vs_currency=usd&days=365&interval=daily"
   },
   "sup_AAVE.json": {
    "ok": true,
-   "bytes": 37965,
+   "bytes": 37967,
    "url": "https://api.coingecko.com/api/v3/coins/aave/market_chart?vs_currency=usd&days=365&interval=daily"
   },
   "sup_GMX.json": {
    "ok": true,
-   "bytes": 37438,
+   "bytes": 37437,
    "url": "https://api.coingecko.com/api/v3/coins/gmx/market_chart?vs_currency=usd&days=365&interval=daily"
   },
   "sup_CAKE.json": {
@@ -2055,47 +2049,47 @@
   },
   "sup_AERO.json": {
    "ok": true,
-   "bytes": 38051,
+   "bytes": 38050,
    "url": "https://api.coingecko.com/api/v3/coins/aerodrome-finance/market_chart?vs_currency=usd&days=365&interval=daily"
   },
   "sup_COW.json": {
    "ok": true,
-   "bytes": 38211,
+   "bytes": 38209,
    "url": "https://api.coingecko.com/api/v3/coins/cow-protocol/market_chart?vs_currency=usd&days=365&interval=daily"
   },
   "sup_ETHFI.json": {
    "ok": true,
-   "bytes": 38035,
+   "bytes": 38033,
    "url": "https://api.coingecko.com/api/v3/coins/ether-fi/market_chart?vs_currency=usd&days=365&interval=daily"
   },
   "sup_CRV.json": {
    "ok": true,
-   "bytes": 38164,
+   "bytes": 38166,
    "url": "https://api.coingecko.com/api/v3/coins/curve-dao-token/market_chart?vs_currency=usd&days=365&interval=daily"
   },
   "sup_JUP.json": {
    "ok": true,
-   "bytes": 38103,
+   "bytes": 38106,
    "url": "https://api.coingecko.com/api/v3/coins/jupiter-exchange-solana/market_chart?vs_currency=usd&days=365&interval=daily"
   },
   "sup_LDO.json": {
    "ok": true,
-   "bytes": 38201,
+   "bytes": 38203,
    "url": "https://api.coingecko.com/api/v3/coins/lido-dao/market_chart?vs_currency=usd&days=365&interval=daily"
   },
   "sup_UNI.json": {
    "ok": true,
-   "bytes": 37870,
+   "bytes": 37867,
    "url": "https://api.coingecko.com/api/v3/coins/uniswap/market_chart?vs_currency=usd&days=365&interval=daily"
   },
   "sup_LINK.json": {
    "ok": true,
-   "bytes": 37577,
+   "bytes": 37576,
    "url": "https://api.coingecko.com/api/v3/coins/chainlink/market_chart?vs_currency=usd&days=365&interval=daily"
   },
   "sup_LIT.json": {
    "ok": true,
-   "bytes": 37404,
+   "bytes": 37506,
    "url": "https://api.coingecko.com/api/v3/coins/lighter/market_chart?vs_currency=usd&days=365&interval=daily"
   },
   "sup_RAY.json": {
@@ -2105,7 +2099,7 @@
   },
   "sup_JTO.json": {
    "ok": true,
-   "bytes": 38195,
+   "bytes": 38194,
    "url": "https://api.coingecko.com/api/v3/coins/jito-governance-token/market_chart?vs_currency=usd&days=365&interval=daily"
   },
   "sup_ENA.json": {
