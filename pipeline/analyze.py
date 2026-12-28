@@ -30,15 +30,16 @@ def simulate(S, sig0, sigL, z, days, n=40000, drift=None, k=.03, steps=1):
     if drift is not None: x += drift
     return S*np.exp(x)
 
+DOTS = (3, 7, 14, 30, 60, 90, 180, 365)
 def calibrate(px):
-    """Does the 80% band contain the truth 80% of the time? Walk-forward since 2018."""
+    """Walk-forward since 2018. Does the 80% band hold the truth 80% of the time, and how close did the middle of the band land?"""
     r = np.log(px).diff().dropna(); v = vol_forecast(r)/np.sqrt(365); z = (r/v.shift(1)).dropna(); L = v.expanding(200).median(); out = []
-    for h in (7, 30, 90):
-        hit, hit50, n = 0, 0, 0
+    for h in DOTS:
+        hit, hit50, miss = 0, 0, []
         for t in r.loc["2018":].index[:-h:max(7, h//4)]:
             zz = z.loc[:t].tail(1500).values; T = np.arange(h); s = L[t]+(v[t]-L[t])*np.exp(-.03*T); x = (RNG.choice(zz, (1500, h))*s).sum(1); x -= np.median(x)
-            y = np.log(px[t+pd.Timedelta(days=h)]/px[t]); a, b, c, d = np.quantile(x, [.1, .25, .75, .9]); hit += a <= y <= d; hit50 += b <= y <= c; n += 1
-        out.append(dict(h=h, cover80=hit/n, cover50=hit50/n, n=n))
+            y = np.log(px[t+pd.Timedelta(days=h)]/px[t]); a, b, c, d = np.quantile(x, [.1, .25, .75, .9]); hit += a <= y <= d; hit50 += b <= y <= c; miss.append(abs(np.exp(y)-1))
+        n = len(miss); m = np.array(miss); out.append(dict(h=h, cover80=hit/n, cover50=hit50/n, n=n, indep=int((px.index[-1]-pd.Timestamp("2018-01-01")).days//h), w5=float((m <= .05).mean()), w10=float((m <= .10).mean()), miss=float(np.median(m))))
     return out
 
 def main():
@@ -46,7 +47,7 @@ def main():
     p = panel(); S = float(next(x for x in J("fticker.json") if x["symbol"] == "BTCUSDT")["lastPrice"]); cg = J("cg_markets.json"); S = float(cg[0]["current_price"]); R["spot"] = S
     # the walk-forward test is the slow step, so reuse it when the last daily close has not changed
     cf_ = ROOT/"data"/"cache_skill.json"; key = str(p.px.dropna().index[-1].date()); old = json.loads(cf_.read_text()) if cf_.exists() else {}
-    if old.get("key") == key and "CAL" in old: W, CAL = old["W"], old["CAL"]
+    if old.get("key") == key and "w10" in (old.get("CAL") or [{}])[0]: W, CAL = old["W"], old["CAL"]
     else:
         with ProcessPoolExecutor(8) as ex: W = list(ex.map(_w, [(n, h) for n in SETS for h in (180, 90, 30, 7)]))
         CAL = calibrate(p.px.dropna()); cf_.write_text(json.dumps(dict(key=key, W=W, CAL=CAL), default=float))
@@ -71,6 +72,13 @@ def main():
     for d in (7, 30, 90, 180, 365):
         a = wk[:, 41] if d == 7 else yr[:, d-1]; path = wk[:, :42] if d == 7 else yr[:, :d]
         H[d] = dict(q=[round(x) for x in np.quantile(a, qs)], up=f((a > S).mean()), low=f((path.min(1) < 41000).mean()), hi60=f((path.max(1) > 60000).mean()), hi80=f((path.max(1) > 80000).mean()), ath=f((path.max(1) > 126000).mean()), bk36=f((path.min(1) < 36700).mean()))
+    # dated dots: the middle price on each date, its range, and how close past forecasts of that length came
+    CD = {c["h"]: c for c in CAL}; day0 = now.normalize()
+    R["dots"] = [dict(h=d, date=str((day0+pd.Timedelta(days=d)).date()), q=[round(x) for x in np.quantile(wk[:, d*6-1] if d <= 7 else yr[:, d-1], qs)], w10=f(CD[d]["w10"], 3), w5=f(CD[d]["w5"], 3), miss=f(CD[d]["miss"], 3), c80=f(CD[d]["cover80"], 3), n=CD[d]["n"], indep=CD[d]["indep"]) for d in DOTS]
+    lo_, hi_ = np.minimum.accumulate(yr, 1), np.maximum.accumulate(yr, 1); R["reach"] = []
+    for lv in (36700, 41000, 60000, 70000):
+        pr = ((lo_ <= lv) if lv < S else (hi_ >= lv)).mean(0); at = np.where(pr >= .5)[0]
+        R["reach"].append(dict(level=lv, p=[[d, f(pr[d-1], 3)] for d in [1]+list(range(5, 366, 5))], half=str((day0+pd.Timedelta(days=int(at[0])+1)).date()) if len(at) else None, halfd=int(at[0])+1 if len(at) else None, y=f(pr[-1], 3)))
     R["horizon"] = H; R["drift"] = dict(d30=f(d30), d90=f(d90), y=.08, m30=f(mac[30]), m90=f(mac[90])); R["cal"] = CAL
     e30 = yr[:, 364]; R["buckets"] = [dict(a=a, b=b, p=f(((e30 >= a) & (e30 < b)).mean())) for a, b in ((0, 36000), (36000, 50000), (50000, 80000), (80000, 126000), (126000, 1e9))]
     R["vol"] = dict(rv={k: f(v, 1) for k, v in rv.items()}, ewma=f(ew, 1), used=f(v7, 1), long=f(vL, 1), dvol=f(J("dvol.json")["result"]["data"][-1][4], 1)); R["dvol"] = [[str(pd.Timestamp(x[0], unit="ms").date()), x[4]] for x in J("dvol.json")["result"]["data"]][-400:]
