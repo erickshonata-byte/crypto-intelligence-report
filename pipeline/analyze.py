@@ -64,6 +64,8 @@ def main():
     wk = simulate(S, v7/100, vL/100, z4, 8, steps=6); yr = simulate(S, v7/100, vL/100, z, 365, drift=drift, n=30000)
     qs = [.05, .1, .25, .5, .75, .9, .95]; fan = lambda a: np.quantile(a, qs, axis=0).T
     R["week"] = dict(q=[[round(x) for x in q] for q in fan(wk)[5:42:6]], start=str(now.date()), up=float((wk[:, 41] > S).mean()), above={str(l): float((wk[:, 41] > l).mean()) for l in range(42000, 60001, 2000)}, above5={str(l): float((wk[:, 31] > l).mean()) for l in range(42000, 60001, 2000)}, touch={str(l): float(((wk[:, :42].max(1) >= l) if l > S else (wk[:, :42].min(1) <= l)).mean()) for l in (41000, 42500, 44000, 45000, 46000, 47000, 48000, 49000, 51100, 51600, 52000, 53000, 54000, 56000, 58000, 60000)})
+    cx = min((o for o in sf if o["days"] <= 8 and o["oi"] > 100), key=lambda x: abs(x["days"]-7)); ci = int(np.clip(round(cx["days"]*6)-1, 0, wk.shape[1]-1))  # compare all three views on one date
+    R["week"]["cmp"] = dict(exp=str(cx["exp"])[:10], above={str(l): float((wk[:, ci] > l).mean()) for l in range(42000, 60001, 2000)})
     fy = fan(yr); R["year"] = dict(q=[[int(d)]+[round(x) for x in fy[d-1]] for d in list(range(1, 30, 2))+list(range(30, 366, 5))+[365]])
     H = {}
     for d in (7, 30, 90, 180, 365):
