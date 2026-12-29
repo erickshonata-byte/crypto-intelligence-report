@@ -72,7 +72,7 @@ def main():
             fin = x.get("closed") or (x["until"] if x["state"] == "not triggered" else None); x["ends"] = fin or "2100-01-01"; I.append(x)
     I.sort(key=lambda x: T(x["published"])); C = [(int(k), r) for e in E if e["counts"] for k, r in e["res"].items()]
     def score(rows): n = len(rows); return dict(n=n, in80=sum(r["in80"] for r in rows), in50=sum(r["in50"] for r in rows), miss=round(float(np.median([r["miss"] for r in rows])), 4), flat=round(float(np.median([r["flat"] for r in rows])), 4)) if n else dict(n=0)
-    S = {str(k): score([r for a, r in C if a == k]) for k in sorted({int(k) for e in E for k in e["q"]})}
+    S = {str(k): score([r for a, r in C if a == k]) for k in sorted({int(k) for e in E if e["counts"] for k in e["q"]})}
     nxt = sorted((str((T(e["made"])+pd.Timedelta(days=int(k))))[:16], int(k)) for e in E if e["counts"] for k in e["q"] if k not in e["res"])
     px = h[h.index >= T(E[0]["made"])-pd.Timedelta(hours=12)]
     OUT.write_text(json.dumps(dict(asof=now.strftime("%Y-%m-%dT%H:%M UTC"), editions=E, ideas=I, by_h=S, all=score([r for _, r in C]), next=nxt[:3], px=[[str(t)[:16], round(p)] for t, p in px.iloc[::max(1, len(px)//300)].items()]), indent=1), encoding="utf8")
