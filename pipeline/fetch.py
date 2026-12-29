@@ -38,7 +38,7 @@ def paged_cm(asset, metrics, name, start="2010-07-01"):
         (RAW / name).write_text(json.dumps(out)); STATUS[name] = {"ok": True, "rows": len(out), "url": "community-api.coinmetrics.io"}
     except Exception as e: STATUS[name] = {"ok": False, "error": str(e)[:120]}
 
-FRED = "T10Y2Y T10Y3M DGS10 DGS2 DGS3MO DGS30 DFII10 T10YIE WALCL RRPONTSYD WTREGEN M2SL BAMLH0A0HYM2 CPIAUCSL PCEPILFE UNRATE PAYEMS ICSA DFEDTARU DTWEXBGS SP500 NASDAQCOM VIXCLS NFCI USREC WRESBAL".split()
+FRED = "T10Y2Y T10Y3M DGS10 DGS2 DGS3MO DGS30 DFII10 T10YIE WALCL RRPONTSYD WTREGEN M2SL BAMLH0A0HYM2 CPIAUCSL PCEPILFE UNRATE PAYEMS ICSA DFEDTARU DTWEXBGS SP500 NASDAQCOM VIXCLS NFCI USREC WRESBAL GDP GDPC1 GDPPOT A191RL1Q225SBEA PCEC96 CPILFESL PCEPI CIVPART SAHMREALTIME MTSDS133FMS GFDEGDQ188S A091RC1Q027SBEA BOPGSTB IEABC INDPRO RRSFS PERMIT CFNAIMA3".split()
 YAHOO = {"dxy": "DX-Y.NYB", "gold": "GC=F", "spx": "^GSPC", "ndx": "^NDX", "vix": "^VIX", "mstr": "MSTR", "coin": "COIN", "oil": "CL=F", "ibit": "IBIT"}
 BGEO = "sopr sth-sopr sth-mvrv sth-realized-price lth-realized-price realized-price nupl puell-multiple reserve-risk etf-flow-btc supply-profit lth-sopr true-market-mean".split()
 RSS = {"cointelegraph": "https://cointelegraph.com/rss", "theblock": "https://www.theblock.co/rss.xml", "decrypt": "https://decrypt.co/feed",
