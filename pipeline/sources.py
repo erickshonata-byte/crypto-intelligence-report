@@ -5,14 +5,15 @@ from lab import J, fred, yahoo, bgeo
 ROOT = Path(__file__).resolve().parent.parent
 # name, link, what it supplies, file pattern in data/status.json
 FEEDS = [
- ("FRED, St. Louis Fed", "https://fred.stlouisfed.org", "Treasury yields, curve, real yields, GDP, inflation, jobs, federal budget, trade, Fed balance sheet, money supply, credit spreads", r"^fred_"),
+ ("FRED, St. Louis Fed", "https://fred.stlouisfed.org", "Treasury yields, curve, real yields, GDP, inflation, jobs, federal budget, trade, Fed balance sheet, money supply, credit spreads", r"^(fred_|ev_v_|ev_c)"),
+ ("Federal Reserve", "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm", "Dates of interest rate decisions", r"^ev_fomc"),
  ("Coin Metrics Community", "https://coinmetrics.io/community-network-data/", "Bitcoin price since 2010, MVRV, active addresses, hash rate, exchange flows; ETH MVRV", r"^cm_"),
  ("bitcoin-data.com (BGeometrics)", "https://bitcoin-data.com", "SOPR, NUPL, holder cost bases, Puell, reserve risk, supply in profit", r"^bg_"),
  ("Binance spot and futures", "https://www.binance.com", "Prices, funding, open interest and long/short ratios for coins, tokenized shares and commodities", r"^(k_|vk_|tk_|tf_|oi_|ls_|btc_|premium|fticker)"),
  ("Coinbase Exchange", "https://exchange.coinbase.com", "Daily Bitcoin price in dollars, for the Coinbase premium", r"^spot_pair"),
  ("Deribit", "https://www.deribit.com", "Options prices, implied volatility, futures premium", r"^(deribit|dvol)"),
  ("CoinGecko", "https://www.coingecko.com", "Market values, circulating supply, dominance, trending coins", r"^(cg_|sup_)"),
- ("DefiLlama", "https://defillama.com", "Protocol fees and revenue, value locked, DEX volume, stablecoins", r"^(llama_|rev_)"),
+ ("DefiLlama", "https://defillama.com", "Protocol fees and revenue, value locked, DEX volume, stablecoins, token unlock schedules", r"^(llama_|rev_|ev_u_)"),
  ("cryptoetf.today", "https://cryptoetf.today/en/bitcoin-etf-flows", "US spot ETF flows by day", r"^etf_"),
  ("CFTC Commitments of Traders", "https://publicreporting.cftc.gov", "CME Bitcoin futures positions by trader type", r"^cftc"),
  ("Polymarket", "https://polymarket.com", "Market odds for Bitcoin prices and Fed decisions", r"^polymarket"),

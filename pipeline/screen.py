@@ -30,11 +30,12 @@ def screen():
     y = lc.shift(-7)-lc; sig = {"7-day momentum": lc.diff(7), "30-day momentum": lc.diff(30), "Price vs 50-day average": lc-np.log(C.rolling(50).mean()), "Low volatility": -lc.diff().rolling(30).std(), "Rising volume": np.log(V.rolling(7).mean()/V.rolling(30).mean())}
     liq = V.rolling(30).mean() > 2e7; ic = []
     for k, x in sig.items():
-        v = []
-        for t in C.index[60:-8:7]:
+        W = [[] for _ in range(7)]  # one set of separate weeks per starting weekday, because a single weekday can look good by luck
+        for i, t in enumerate(C.index[60:-8]):
             d = pd.concat([x.loc[t], y.loc[t]], axis=1)[liq.loc[t]].dropna()
-            if len(d) >= 10: v.append(d.rank().corr().iloc[0, 1])
-        v = np.array(v); ic.append(dict(signal=k, ic=float(v.mean()), t=float(v.mean()/v.std(ddof=1)*len(v)**.5), weeks=len(v), pos=float((v > 0).mean())))
+            if len(d) >= 10: W[i % 7].append(d.rank().corr().iloc[0, 1])
+        W = [np.array(v) for v in W]; ts = [float(v.mean()/v.std(ddof=1)*len(v)**.5) for v in W]; v = np.concatenate(W)
+        ic.append(dict(signal=k, ic=float(v.mean()), t=float(np.mean(ts)), tlo=min(ts), thi=max(ts), weeks=len(W[0]), pos=float((v > 0).mean())))
     return rows, ic
 if __name__ == "__main__":
     r, ic = screen(); print(pd.DataFrame(ic).round(3).to_string()); d = pd.DataFrame(r).drop(columns="spark"); d["mcap"] /= 1e9; d["vol7"] /= 1e6; d["oi"] /= 1e6; d["fund"] *= 1e4

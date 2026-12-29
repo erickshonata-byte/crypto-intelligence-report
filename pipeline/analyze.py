@@ -152,7 +152,7 @@ def main():
             q = paths[i, at[i]+1:at[i]+1+hold]*(1 if trig == "close" else entry/paths[i, at[i]]); fillpx = paths[i, at[i]] if trig == "close" else entry; sl = (q <= stop) if sg > 0 else (q >= stop); s_ = sl.argmax() if sl.any() else 10**6
             for x in tgts: tp = (q >= x) if sg > 0 else (q <= x); t_ = tp.argmax() if tp.any() else 10**6; out[str(x)] += t_ < s_
             tp = (q >= tgts[0]) if sg > 0 else (q <= tgts[0]); t_ = tp.argmax() if tp.any() else 10**6; ex_ = stop if s_ < t_ else tgts[0] if t_ < 10**6 else q[-1]; R_.append(sg*(ex_-fillpx)/abs(entry-stop))
-        k = max(len(ids), 1); return dict(p_entry=f(len(ids)/len(paths)), p_tgt={a: f(v/k) for a, v in out.items()}, ev=f(np.mean(R_) if R_ else 0, 2), rr=[f(abs(x-entry)/abs(entry-stop), 2) for x in tgts])
+        k = max(len(ids), 1); return dict(side=side, entry=entry, stop=stop, tgts=tgts, trig=trig, p_entry=f(len(ids)/len(paths)), p_tgt={a: f(v/k) for a, v in out.items()}, ev=f(np.mean(R_) if R_ else 0, 2), rr=[f(abs(x-entry)/abs(entry-stop), 2) for x in tgts])
     def alt(sym): a = atr[sym]; vv = float(np.std(np.diff(np.log(a["spark"][-31:]))))*np.sqrt(365); return simulate(a["px"], vv, vv, z4, 28, steps=6, n=8000)
     R["trades_math"] = {"btc_break": trade("long", 51600, 48600, [56000, 58100], "close", P), "btc_fade": trade("short", 51000, 52900, [46600, 44000], "limit", P), "btc_low": trade("long", 42500, 39800, [48700, 51000], "limit", P)}
     hy = atr["HYPE"]; R["trades_math"]["hype"] = trade("long", 66, 60.4, [76, 84], "limit", alt("HYPE"))
